@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="web/lab.css">
   <script src="web/models.js" defer></script>
   <script src="web/lab.js" defer></script>
+  <script src="web/torque.js" defer></script>
 </head>
 <body>
 <header>
@@ -21,7 +22,7 @@
       <div>关节实验室<small>ROBOT JOINT LAB</small></div>
     </div>
     <nav aria-label="实验选择">
-      <a href="#field" aria-current="page">旋转磁场</a><a href="#lever">持重与精度</a><a href="#photos">电机实物</a>
+      <a href="#field" aria-current="page">旋转磁场</a><a href="#torque">转矩实验</a><a href="#lever">持重与精度</a><a href="#photos">电机实物</a>
     </nav>
     <span class="offline">离线实验</span>
   </div>
@@ -78,6 +79,77 @@
         </div>
       </details>
     </div>
+  </section>
+  <section id="torque" hidden aria-labelledby="torque-title">
+    <div class="intro">
+      <div class="tag">实验 02　 /　理想表贴式永磁同步电机</div>
+      <h1 id="torque-title">转过多少度，转矩首次归零？</h1>
+      <p>先记录初始读数。保持电流方向为 90°，从 0° 开始增大机械角，找到第一个零点。然后在原位置切换到“跟随转子”。</p>
+    </div>
+    <div class="layout">
+      <article class="panel">
+        <div class="heading"><h2>从转轴到磁链</h2><span>2 对极 · 逆时针为正</span></div>
+        <div class="paper rotor-paper">
+          <svg id="rotor-dials" viewBox="0 0 500 244" role="img" aria-label="四极转子的机械位置与电流、磁链的电角度"></svg>
+          <div class="rotor-key"><span>转子磁链 d 轴</span><span>电流矢量</span><span>正 q 轴</span></div>
+        </div>
+        <div class="stats">
+          <div>电角差 δ<strong id="lead-value"></strong></div>
+          <div>电磁转矩<strong id="torque-value"></strong></div>
+          <div>三相铜损<strong id="loss-value"></strong></div>
+        </div>
+      </article>
+      <article class="panel torque-inputs">
+        <div class="heading"><h2>改变相对位置</h2><button class="reset" id="motor-reset">复位</button></div>
+        <div class="controls">
+          <div class="photo-select" role="group" aria-label="电流方向模式">
+            <button id="hold-field" aria-pressed="true">固定电流方向</button>
+            <button id="follow-field" aria-pressed="false">跟随转子</button>
+          </div>
+          <label for="rotor-angle">转子机械角 θm <output id="rotor-reading" for="rotor-angle"></output></label>
+          <input id="rotor-angle" type="range" min="0" max="360" step="1" value="0">
+          <div class="marks" id="motor-steps" aria-label="机械角取样点">
+            <button>0°</button><button>30°</button><button>45°</button><button>90°</button><button>180°</button><button>360°</button>
+          </div>
+          <label for="field-angle"><span id="field-label">电流方向 φ</span><output id="field-reading" for="field-angle"></output></label>
+          <input id="field-angle" type="range" min="0" max="360" step="1" value="90">
+          <div class="ends" id="field-range"><span>0°</span><span>360°</span></div>
+          <div class="currents">
+            <span class="a">A <b id="motor-ia"></b></span><span class="b">B <b id="motor-ib"></b></span><span class="c">C <b id="motor-ic"></b></span>
+          </div>
+          <div class="actions">
+            <button id="take-point" class="main-button">记录读数</button>
+            <span id="reading-status" role="status"></span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <article class="note lab-book">
+      <div class="log-head">
+        <h2>实验记录</h2>
+        <div><button id="save-log" class="reset" disabled>下载 CSV</button><button id="clear-log" class="reset" disabled>清空</button></div>
+      </div>
+      <p id="log-hint">试着记录 0°、30°、45°、90° 四组读数。转矩改变时，铜损发生了什么变化？</p>
+      <div id="records" hidden>
+        <table>
+          <caption>本页静态计算，刷新前可下载保存<span>。左右滑动表格查看更多角度</span></caption>
+          <thead><tr><th>模式</th><th>机械角</th><th>转矩 (mN·m)</th><th>铜损 (W)</th><th>电角度</th><th>电流方向</th><th>电角差</th></tr></thead>
+          <tbody id="samples"></tbody>
+        </table>
+      </div>
+      <details>
+        <summary>查看当前读数的推导和参数</summary>
+        <div class="derivation">
+          <p>固定相电流峰值 0.30 A。教学假设为 2 对极，永磁体每相磁链峰值 0.020 Wb，每相电阻 2 Ω，直轴和交轴电感相等。零位时转子磁链与 A 相正磁轴对齐。</p>
+          <p id="motor-angles" class="math"></p>
+          <p id="motor-dq" class="math"></p>
+          <p id="motor-t" class="math"></p>
+          <p id="motor-cu" class="math"></p>
+          <p>沿磁链方向的是 d 轴电流，垂直于磁链的是 q 轴电流。该模型只有 q 轴电流产生转矩，两者都会造成铜损。跟随模式默认让电流超前磁链 90°，可以手动改变这个角差。</p>
+          <p>左图按机械角转动，右图按电角度转动。每个位置都是人为指定的瞬间，正负转矩分别表示逆时针、顺时针的作用趋势。没有求解惯性、加速度、温升或驱动器响应，数值不用于硬件选型。</p>
+        </div>
+      </details>
+    </article>
   </section>
   <section id="lever" hidden aria-labelledby="lever-title">
     <div class="intro">
