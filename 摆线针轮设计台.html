@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>摆线针轮设计台 · WK3510</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152e43;--muted:#546c80;--edge:#d9e3ec;--blue:#175dbe;--deep:#102b43;--green:#006d60;--paper:#f2f5f8;--mono:'Cascadia Mono',Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.65 'Segoe UI','Microsoft YaHei UI','Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}h1{font-size:21px;letter-spacing:.5px}h2{font-size:17px;font-weight:650}h3{font-size:15px}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button,a,input{touch-action:manipulation}button{background:white;border:1px solid var(--edge);border-radius:7px;padding:6px 12px;white-space:nowrap;font-weight:550}button:hover{background:#edf4fd;border-color:#abc6eb}button:disabled{opacity:.45;cursor:default}button.primary,.primary:hover{background:var(--blue);color:white;border-color:var(--blue)}button.primary:hover{background:#104e9d}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #74aefa;outline-offset:2px}
+header{background:var(--deep);color:#fff}.wrap{max-width:1630px;margin:auto;padding:0 clamp(14px,2.75vw,46px)}.row{display:flex;align-items:center;gap:10px}.spread{justify-content:space-between}
+header .wrap{display:flex;align-items:center;gap:17px;min-height:72px}header svg{width:40px;height:40px}header small{color:#abc3d8;font-size:12px;letter-spacing:.6px}header nav{margin-left:auto;display:flex;gap:24px;font-size:14px}header a{color:#e7f0fa}
+header .code{font:13px var(--mono);padding:6px 10px;border:1px solid #4e6579;border-radius:6px;color:#bcdbff}
+.lead{display:flex;align-items:center;justify-content:space-between;padding:19px 0 16px;gap:15px}.lead p{color:var(--muted);font-size:13px}.lead strong{color:var(--ink)}.dot{color:var(--blue);font-weight:700}
+.board{display:grid;grid-template-columns:310px minmax(398px,1fr) 287px;gap:16px;align-items:start}
+.card{background:white;border:1px solid var(--edge);border-radius:13px;box-shadow:0 2px 4px #21395304;overflow:hidden;min-width:0}
+.bar{min-height:58px;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:10px;border-bottom:1px solid var(--edge)}
+.small,small{font-size:12.5px;color:var(--muted)}.lite{background:#e9f2fe;color:#144e95;border-radius:5px;padding:3px 8px;font-size:12px}.reset{border:0;color:var(--blue);padding:3px 6px;font-size:13px}
+.part{border-bottom:1px solid var(--edge);padding:13px 16px 14px}.part:last-child{border:0}
+.part h3{display:flex;align-items:center;gap:9px;margin-bottom:6px}.index{display:inline-grid;place-items:center;min-width:25px;height:24px;font:600 13px var(--mono);color:var(--blue);background:#e9f2ff;border-radius:6px}
+.part p{font-size:12.5px;line-height:1.55;color:var(--muted);margin-bottom:8px}.field{display:grid;grid-template-columns:1fr 95px 26px;align-items:center;gap:6px;font-size:13.5px;margin-top:6px}
+.field span{white-space:nowrap}.field i{font:12px var(--mono);color:#627f96;padding-left:4px}.field em{font:12px var(--mono);color:var(--muted)}
+input[type=number]{width:100%;min-width:0;border:1px solid #c9d6e2;border-radius:6px;padding:5px 4px 5px 7px;text-align:right;font:600 15px/20px var(--mono);background:#fbfcfe;outline:none}
+input[type=number]:focus{border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px #d8e9ff}input[aria-invalid=true]{border-color:#bc3729;background:#fff5f2}
+.segment{display:flex;padding:3px;background:#edf2f7;border-radius:8px;gap:2px}.segment button{font-size:13px;padding:4px 10px;border:0;background:transparent;color:var(--muted);border-radius:6px}.segment button[aria-pressed=true]{background:white;color:var(--blue);box-shadow:0 1px 4px #0c335320}
+.view{background-color:#f8fbfd;background-image:linear-gradient(#e6edf3 1px,transparent 1px),linear-gradient(90deg,#e6edf3 1px,transparent 1px);background-size:24px 24px;position:relative}
+.view svg{width:100%;height:clamp(375px,36vw,552px);display:block;font-family:inherit}
+.hud{position:absolute;left:14px;top:14px;display:grid;gap:2px;color:#577083;font:12px/1.45 var(--mono);background:#f8fbfddd;padding:5px 7px;border-radius:5px;pointer-events:none}
+.legend{font-size:12px;padding:8px 12px;border-block:1px solid var(--edge);justify-content:center;flex-wrap:wrap;gap:8px 17px}.legend span{display:inline-flex;gap:6px;align-items:center}.swatch{width:11px;height:11px;border-radius:3px;display:inline-block;border:1px solid currentColor}
+.control{padding:14px 17px}.control .row{gap:10px}.control button{font-size:13px;padding:6px 10px}.control input[type=range]{min-width:48px;flex:1;accent-color:var(--blue);cursor:pointer}.control output{font:600 14px var(--mono);min-width:55px;text-align:right}.control .note{margin-top:9px;color:var(--muted);font-size:12.5px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--edge);background:#fbfcfe;padding:12px 0}.stats div{text-align:center;border-right:1px solid var(--edge)}.stats div:last-child{border:0}.stats b{display:block;font:600 20px/1.5 var(--mono);color:#184f95}
+.center{display:grid;gap:14px;min-width:0}.message{padding:13px 16px;border:1px solid #cddff2;background:#eaf3ff;color:#224d7a;border-radius:10px;font-size:13px}.message strong{display:block;font-size:14px;margin-bottom:3px}.message.bad{background:#fff0eb;color:#9e3525;border-color:#f2c2b4}.message.warn{background:#fff7e8;color:#855420;border-color:#efdbad}
+.side{display:grid;gap:14px}.numbers{padding:6px 17px 13px}.kv{display:flex;justify-content:space-between;align-items:baseline;gap:9px;line-height:1.45;padding:8px 0;border-bottom:1px solid #edf1f5;font-size:13.5px}.kv:last-child{border:0}.kv b{font:600 14px var(--mono);white-space:nowrap}.kv.hot b{color:var(--blue)}.kv.bad b,.red{color:#b33628}.kv.warn b{color:#956016}.status{font-size:12px;white-space:nowrap;border-radius:5px;background:#e2f6f0;color:var(--green);padding:3px 7px}.status.warn{background:#fff2d7;color:#87540b}.status.bad{background:#ffebe6;color:#b33628}.asideNote{padding:0 17px 15px;color:var(--muted);font-size:12.5px}.rightlink{display:block;text-align:center;padding:10px 12px;border-top:1px solid var(--edge);background:#f7faff;font-weight:600}
+section[id]{scroll-margin-top:12px}.sectiontitle{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:27px 0 13px}.sectiontitle h2{font-size:20px}
+.swgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(330px,1fr);gap:16px;align-items:start}.inner{padding:16px 20px}.inner p{color:var(--muted);font-size:13.5px}.formula{margin:14px 0}.formula .row{margin-bottom:6px}.formula button{color:var(--blue);padding:3px 12px;font-size:13px}.formula code{display:block;font:15px/1.7 var(--mono);overflow-wrap:anywhere;background:#f2f6fa;border:1px solid #dde7ef;color:#0b3c70;padding:12px;border-radius:8px;user-select:all;min-height:49px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;text-align:left}th,td{padding:9px 8px;border-bottom:1px solid #e2eaf1}th{font-size:12.5px;color:var(--muted);background:#f5f8fb}td b{font-family:var(--mono);color:var(--blue)}.steps{padding:0;list-style:none;margin:0}.steps li{padding:14px 0 14px 37px;border-bottom:1px solid var(--edge);position:relative}.steps li:first-child{padding-top:0}.steps li:last-child{border:0;padding-bottom:0}.steps .index{position:absolute;left:0}.steps p{margin-top:4px}.steps b{color:var(--ink)}.steps h3{font-size:14.5px}.details{margin:16px 0}.details summary{padding:15px 20px;cursor:pointer;font-weight:600}.details .inner{border-top:1px solid var(--edge);display:grid;gap:8px}.ref{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px}.blank{color:#627b91;min-height:120px;padding:20px;font-size:14px}.hide{display:none!important}
+footer{margin:18px 0 27px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}
+@media(min-width:1500px){.board{grid-template-columns:335px minmax(540px,1fr) 320px}.part{padding:15px 18px}.kv{padding:9px 0}.field{grid-template-columns:1fr 105px 30px}}
+@media(max-width:1180px){.wrap{padding:0 16px}.board{grid-template-columns:276px minmax(355px,1fr) 250px;gap:12px}.field{grid-template-columns:1fr 83px 21px;font-size:13px}.part{padding-inline:13px}.bar{padding:11px 13px}.kv{font-size:13px}.numbers{padding-inline:12px}.hud{font-size:11px;left:6px;top:6px}.stats b{font-size:18px}.segment button{padding:4px 8px}}
+@media(max-width:960px){.board{grid-template-columns:280px minmax(0,1fr)}.side{grid-column:1/-1;grid-template-columns:1fr 1fr}.side>.card:last-child{grid-column:1/-1}.swgrid{grid-template-columns:1fr}.lead p{max-width:70%}.wrap{padding:0 12px}.code{display:none}.field{font-size:13px}header nav{gap:12px}.view svg{height:clamp(380px,55vw,510px)}}
+@media(max-width:720px){.board{display:flex;flex-direction:column}.board>*{width:100%}.center{order:-1}.lead{padding:12px 0}.lead p{font-size:12px;max-width:none}.lead .primary{display:none}.side{grid-template-columns:1fr}.field{grid-template-columns:1fr 105px 28px}.part{padding:12px 16px}header nav{display:none}header .wrap{min-height:63px;gap:10px}h1{font-size:18px}header svg{width:34px}.view svg{height:min(97vw,480px)}.hud{top:5px;font-size:10px;padding:2px}.wrap{padding:0 10px}.segment button{padding:4px 7px}.stats b{font-size:16px}.stats small{font-size:11px}.legend{gap:5px 10px;font-size:11px}.control{padding:12px}.control button{padding:5px 8px}.control .row{gap:5px}.sectiontitle h2{font-size:17px}.inner{padding:15px}.sectiontitle .small{display:none}.bar h2{font-size:15px}footer{flex-direction:column}th,td{padding:8px 4px}.formula code{font-size:14px}}
+</style></head><body>
+<header id="top"><div class="wrap">
+<svg viewBox="-24 -24 48 48" fill="none" stroke="#a6d5ff" stroke-width="2.4" aria-hidden="true"><circle r="21" opacity=".5"/><path d="M0-16Q5-10 11-11Q10-5 16 0Q10 5 11 11Q5 10 0 16Q-5 10-11 11Q-10 5-16 0Q-10-5-11-11Q-5-10 0-16Z"/><circle r="5.6" stroke="#fff"/></svg>
+<div><h1>摆线针轮设计台</h1><small>WK3510　/　单级 · 一齿差 · 固定针齿圈</small></div>
+<nav><a href="#design">选参数</a><a href="#sw">抄方程</a><a href="#assembly">装配双片</a></nav><span class="code">mm　/　rad</span></div></header>
+<main class="wrap">
+<div class="lead"><p><strong>第一次建模</strong>　按左侧 01 至 04 依次调整，先看几何检查，再把方程复制到 SolidWorks。默认值供试装推敲。</p><button class="primary" data-go="sw">查看建模方程 ↓</button></div>
+<section class="board" id="design">
+<div class="card"><div class="bar"><h2>设计参数</h2><button id="reset" class="reset">↺ 恢复示例</button></div>
+<form id="params" autocomplete="off" onsubmit="return false"></form></div>
+<div class="center">
+<div class="card">
+<div class="bar"><h2>啮合俯视图</h2><div class="segment" id="modes" aria-label="显示摆线轮"><button data-mode="A" aria-pressed="true">A 片</button><button data-mode="B" aria-pressed="false">B 片</button><button data-mode="AB" aria-pressed="false">双片叠看</button></div></div>
+<div class="view">
+<svg id="fig" xmlns="http://www.w3.org/2000/svg" viewBox="-260 -224 520 448" role="img" aria-label="固定外针、摆线轮、输出销与孔的正投影，输入角可调"></svg>
+<div class="hud" id="hud"></div>
+</div>
+<div class="legend row"><span><i class="swatch" style="background:#ced9e5;color:#50667d;border-radius:50%"></i>固定针齿</span><span><i class="swatch" style="background:#b9d8ff;color:#2770c9"></i>A 片</span><span><i class="swatch" style="background:#c0ede5;color:#007565"></i>B 片</span><span><i class="swatch" style="background:#ffc167;color:#944908;border-radius:50%"></i>输出销</span></div>
+<div class="control"><div class="row"><button class="primary" id="play">▶ 慢放</button><input id="angle" aria-label="输入轴角度" type="range" step="0.5" min="0" max="360" value="0"><output id="read" for="angle">0.0°</output><button id="zero">归零</button></div><div class="note" id="motion"></div></div>
+<div class="stats" id="stats"></div>
+</div>
+<div class="message" id="hint" aria-live="polite"></div>
+<div class="card"><div class="bar"><h2>输出孔怎么定</h2><span class="lite">跟随输入值</span></div><div class="inner" id="holemath"></div></div>
+</div>
+<aside class="side">
+<div class="card"><div class="bar"><h2>草图尺寸</h2><span class="small">单位 mm</span></div><div class="numbers" id="dims"></div><a href="#sw" class="rightlink">进入 SolidWorks 步骤 ↓</a></div>
+<div class="card"><div class="bar"><h2>几何检查</h2><span id="status" class="status"></span></div><div id="checks" class="numbers"></div><p class="asideNote" id="checknote"></p></div>
+<div class="card"><div class="bar"><h2>双片相位</h2><span class="small">输入归零时</span></div><div id="phase" class="numbers"></div><p class="asideNote">从同一端看，逆时针为正。B 片偏心轴线与 A 片相反，两片分处不同轴向平面。</p></div>
+</aside>
+</section>
+<section id="sw">
+<div class="sectiontitle"><h2>SolidWorks 建模指南</h2><span class="small">二维草图　/　MMGS　/　参数性曲线</span></div>
+<div class="swgrid">
+<div class="card">
+<div class="bar"><h2>摆线轮外轮廓</h2><span class="lite">A、B 共用</span></div>
+<div class="inner" id="eqbox">
+<p>先在前视基准面新建草图。原点放在<strong>摆线轮自己的轴承孔中心</strong>。选择「工具 → 草图绘制实体 → 方程式驱动的曲线 → 参数性」。只粘贴下方表达式，不加等号或单位。</p>
+<div class="formula"><div class="row spread"><b>X(t)</b><button data-copy="eqX">复制 X</button></div><code id="eqX"></code></div>
+<div class="formula"><div class="row spread"><b>Y(t)</b><button data-copy="eqY">复制 Y</button></div><code id="eqY"></code></div>
+<table><thead><tr><th>同一草图内</th><th>t₁ 起点</th><th>t₂ 终点</th></tr></thead><tbody><tr><td>第一段</td><td><b>0</b></td><td><b>pi</b></td></tr><tr><td>第二段</td><td><b>pi</b></td><td><b>2*pi</b></td></tr></tbody></table>
+<p style="margin:12px 0">两次填相同的 X、Y，仅更改 t 范围。t 是弧度，SQR 表示开平方。单条方程曲线不允许自身闭合。若输入框无法识别 pi，可将 pi 和 2*pi 分别填为 3.141592653589793 和 6.283185307179586。检查两对端点是否重合，必要时添加重合关系。打开「上色的草图轮廓」确认封闭后再拉伸。避免用一根直线补缝。</p>
+<div id="probe" class="message"></div>
+<p class="small" style="margin-top:13px">复制的是当前数值版方程。改变网页参数后，记得同步修改 SW 中两段曲线和相关尺寸。拖动输入角只改变装配预览，不改变零件方程。</p>
+</div>
+<div class="blank hide" id="eqerr">请先消除几何冲突，再复制方程。</div>
+</div>
+<div class="card" id="assembly"><div class="bar"><h2>从零件到装配体</h2><span class="small">按此顺序画</span></div><div id="guide" class="inner"></div></div>
+</div></section>
+<details class="card details" id="theory"><summary>计算依据、适用范围与资料</summary>
+<div class="inner">
+<p><b>坐标约定</b>　从同一侧看，X 向右，Y 向上，第一根针齿在 +X。输出用中心销架，固定针齿圈。Z 为摆线轮齿数，N = Z + 1 为针齿数，R 为针齿分布圆半径。输入角 θ 对应盘心 (e cos θ, e sin θ)，盘自转角为 −θ/Z。</p>
+<p><b>生成外形</b>　在随盘转动的坐标中，针心轨迹 P(t) = R·u(t) − e·u(Nt)，u(t) = (cos t, sin t)。将轨迹沿内法线偏移 r + g 即为这里的轮廓，r 是接触外半径，g 是等距让量。法线方向由 R·u(t) − Ne·u(Nt) 归一化得到。g = 0 可看理论相切状态，实际间隙请依据加工误差另定。</p>
+<p><b>局部曲率</b>　K = N × e / R 必须小于 1。令 c = cos(Zt)，针心轨迹有向曲率为 [1 + NK² − (N+1)Kc] / [R(1 + K² − 2Kc)^(3/2)]。比较区间两端和区间内驻点的最大正曲率，取倒数后减去 r + g。余量不为正时，内偏移可能出现尖点或折返。该检查不等同于全局无干涉证明。</p>
+<p><b>边界</b>　齿根至输出孔按最小齿根半径估算，采用保守整圆界。外壳按圆柱外包络评估，未考虑内腔、挡边、安装孔、偏心轴承公差、销轴挠曲、热膨胀、刀具半径和轴向碰撞。1 mm 以下的剩余材料仅作醒目提醒。间隙、孔径和片厚均为名义设计量。不能据此承诺转矩、回差或寿命。</p>
+<p><b>示例来源</b>　沿用项目 A03 的 9∶1、偏心 0.60 mm 和 12 × 21 × 5 mm 轴承占位，外径参照 R5 板框。其余参数是可修改的试算起点，外壳直径与针齿分布圆可分别调整。</p>
+<div class="ref"><a href="https://help.solidworks.com/2024/Chinese-simplified/SolidWorks/sldworks/HIDD_DVE_SKETCH_EQCURVE.htm" target="_blank" rel="noopener">SolidWorks 曲线说明 ↗</a><a href="https://www.tec-science.com/mechanical-power-transmission/planetary-gear/how-does-a-cycloidal-gear-drive-work/" target="_blank" rel="noopener">摆线传动原理 ↗</a><a href="https://www.mdpi.com/2075-1702/10/8/672" target="_blank" rel="noopener">齿廓与接触分析 ↗</a></div>
+</div></details>
+<footer><span>WK3510　·　平面几何试算　/　当前参数仅保存在本机浏览器，建议另记最终值。</span><a href="#top">回到顶部 ↑</a></footer>
+</main><script>
+'use strict';
+const el=id=>document.getElementById(id), TAU=2*Math.PI,rad=Math.PI/180;
+const {cos,sin,sqrt,abs,min,max,hypot}=Math;
+const fmt=(v,n=3)=>Number(v.toFixed(n)).toString(), num=v=>fmt(v,12);
+const groups=[
+ ['先定外壳与速比','外壳先按可用空间定。减速比取整数，电机转速 = 输出转速 × 减速比。外针比齿数多一根。',[
+ ['od','外壳外径','D',56,10,500,1,'mm'],['z','目标减速比','Z',9,3,60,1,'∶1'],['rpm','目标输出转速','',30,0,3000,1,'rpm']]],
+ ['再定针齿与偏心','按实际接触外径填，有滚套就量滚套外径。先选可买到的标准件，再调偏心。',[
+ ['pc','针齿分布圆','Dp',46,5,490,0.5,'mm'],['pin','针齿接触外径','d',4,0.5,60,0.5,'mm'],['e','偏心距','e',0.6,0.01,30,0.05,'mm']]],
+ ['布置轴承与输出销','轴承外径决定中心孔。输出销在盘内绕行，过孔会自动加上偏心行程。',[
+ ['bore','中心轴承孔径','Db',21,1,420,1,'mm'],['thk','单片厚度','b',5,0.1,100,0.5,'mm'],['m','输出销数量','M',6,2,36,1,'根'],['outpc','输出销分布圆','Do',30,1,480,0.5,'mm'],['op','输出销接触外径','do',4,0.1,80,0.5,'mm']]],
+ ['最后给间隙','都是单边值。g 控制齿廓内缩，c 只影响输出孔。填 0 看理论相切。示例间隙未经打印或机加工标定。',[
+ ['g','齿廓等距让量','g',0.04,0,3,0.01,'mm'],['gap','输出孔额外间隙','c',0.05,0,3,0.01,'mm']]]
+];
+const fields=groups.flatMap(g=>g[2]),key='wk3510-cycloid-design-v1';
+let D=null,mode='A',theta=0,playing=false,timer=null,last=0;
+let persisted={};
+try{persisted=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{}
+el('params').innerHTML=groups.map(([title,note,items],j)=>`<div class="part"><h3><span class="index">0${j+1}</span>${title}</h3><p>${note}</p>`+items.map(([id,label,sym,v,lo,hi,step,unit])=>`<label class="field" for="${id}"><span>${label}<i>${sym}</i></span><input id="${id}" type="number" min="${lo}" max="${hi}" step="${step}" value="${v}" title="${label}，范围 ${lo} 至 ${hi} ${unit}" aria-label="${label}"><em>${unit}</em></label>`).join('')+'</div>').join('');
+fields.forEach(([id])=>{if(Number.isFinite(persisted[id]))el(id).value=persisted[id]});
+function profile(d,t){
+ const x=cos(t),y=sin(t),u=cos(d.n*t),v=sin(d.n*t);
+ const nx=d.R*x-d.a*u,ny=d.R*y-d.a*v,h=d.rp/hypot(nx,ny);
+ return [d.R*x-d.e*u-h*nx,d.R*y-d.e*v-h*ny]
+}
+function sw(d,trig){
+ const {R,e,n,a,rp,z}=d;
+ return `${num(R)}*${trig}(t)-${num(e)}*${trig}(${n}*t)-${num(rp)}*(${num(R)}*${trig}(t)-${num(a)}*${trig}(${n}*t))/sqr(${num(R*R+a*a)}-${num(2*R*a)}*cos(${z}*t))`
+}
+function solve(p){
+ const {od,z,pc,pin,e,bore,m,outpc,op,g,gap}=p;
+ const n=z+1,R=pc/2,r=pin/2,rp=r+g,a=e*n,K=a/R,L=outpc/2,H=op/2+e+gap;
+ const root=R-e-rp,tip=R+e-rp,shift=180/z;
+ const result={...p,n,R,r,rp,a,K,L,H,root,tip,shift,checks:[],warn:[],err:[]};
+ function check(name,val,suggestion,material=true,exact=true){
+    const bad=val<=1e-8,near=!bad&&material&&val<1;
+    if(bad)result.err.push(suggestion);
+    else if(near)result.warn.push(name+'不足 1 mm，需结合材料、载荷与工艺复核。');
+    result.checks.push([name,exact?fmt(val,4):fmt(val,5),bad?'bad':near?'warn':''])
+ }
+ if(K>=1-1e-9)result.err.push(`短幅系数 K 必须小于 1。减小偏心距至 ${fmt(R/n,5)} mm 以下，或增大针齿分布圆。`);
+ result.checks.push(['短幅系数 K',fmt(K,5),K>=1-1e-9?'bad':'']);
+ if(K<1-1e-9){
+    const u=max(-1,min(1,(2-n+(2*n-1)*K*K)/((n+1)*K)));
+    const curvature=c=>(1+n*K*K-(n+1)*K*c)/(R*Math.pow(1+K*K-2*K*c,1.5));
+    const rho=1/max(curvature(-1),curvature(1),curvature(u));
+    result.rho=rho;
+    check('曲率余量',rho-rp,'齿廓局部发生折返风险。请先减小针齿外径或让量，再调整偏心距。',false);
+ }
+ check('相邻针齿净距',pc*sin(Math.PI/n)-pin,'相邻针齿相碰。减小接触直径、减少齿数或增大针齿分布圆。');
+ check('外缘剩余厚度',od/2-max(R+r,tip+e),'外圈针齿或摆线轮运动包络超出外壳。增大外径或减小针齿分布圆。');
+ check('轴承孔至输出孔',L-H-bore/2,'中心孔与输出孔相碰。增大输出销分布圆，或缩小轴承及输出孔。');
+ check('相邻输出孔净距',outpc*sin(Math.PI/m)-2*H,'相邻输出孔相碰。减少输出销数量、缩小销径或增大分布圆。');
+ check('输出孔至齿根¹',root-L-H,'输出孔超出保守齿根圆。缩小输出销分布圆或孔径，或扩大针齿圈。');
+ check('输出销至固定针',R-r-L-op/2,'输出销的运动范围与针齿圈重叠。减小输出销分布圆或直径。');
+ if(g===0||gap===0)result.warn.push('存在零间隙设置，仅供理论相切对照。');
+ if(e<=g)result.warn.push('让量接近或超过偏心距，请检查齿高和传动可行性。');
+ if(rp>=R-e)result.err.push('针齿与让量过大，齿根圆不存在。');
+ let same=null;
+ for(let j=0;j<m;j++){const deg=j*360/m; if(abs(Math.sin((deg+shift)*rad*z/2))<1e-8){same=deg;if(abs(deg-180)<1e-6)break}}
+ result.same=same;
+ result.ok=result.err.length===0;
+ return result
+}
+function rows(id,items){
+ el(id).innerHTML=items.map(([a,b,c])=>`<div class="kv ${c||''}"><span>${a}</span><b>${b}</b></div>`).join('')
+}
+function note(type,title,messages){
+ el('hint').className='message '+type;
+ el('hint').innerHTML='<strong>'+title+'</strong>'+messages.join('<br>');
+}
+function stats(items){
+ el('stats').innerHTML=items.map(([name,val])=>`<div><small>${name}</small><b>${val}</b></div>`).join('')
+}
+function setValid(ok){
+ el('eqbox').classList.toggle('hide',!ok);el('eqerr').classList.toggle('hide',ok);
+ for(const b of document.querySelectorAll('[data-copy],#angle,#play,#zero,[data-mode]'))b.disabled=!ok;
+ if(!ok){
+  stop();el('eqX').textContent=el('eqY').textContent='';el('guide').innerHTML='<p>尺寸检查通过后，这里会显示当前方案的装配步骤。</p>';
+  el('fig').innerHTML='<g text-anchor="middle"><circle r="40" cy="-25" fill="#fff4eb" stroke="#d79461" stroke-width="2"/><text y="-10" font-size="42" fill="#b45f23">!</text><text y="60" font-size="18" fill="#8e4721">请根据下方提示修正参数</text><text y="89" font-size="14" fill="#526576">已暂停预览与方程复制</text></g>';
+  el('motion').textContent='修正几何冲突后，预览会自动恢复。';el('hud').textContent='';
+ }
+}
+function update(){
+ let p={},errors=[];
+ for(const [id,label,,def,lo,hi,,unit] of fields){
+    const x=el(id),v=x.valueAsNumber,integer=id==='z'||id==='m';
+    let fail=!Number.isFinite(v)||v<lo||v>hi||(integer&&!Number.isInteger(v))||Math.abs(v-Number(v.toFixed(5)))>1e-9;
+    if(fail) errors.push(`${label}请输入 ${lo}～${hi} ${unit} 内的${integer?'整数':'数值，最多五位小数'}。`);
+    x.setAttribute('aria-invalid',String(fail));p[id]=v
+ }
+ if(errors.length){
+   D=null;setValid(false);note('bad','请检查输入',errors);stats([['方案','—']]);
+   for(const id of ['dims','checks','phase','holemath','checknote'])el(id).innerHTML='';
+   el('status').textContent='输入待补全';el('status').className='status bad';return
+ }
+ D=solve(p);const d=D;
+ const {n,z,od,rpm,pc,R,K,pin,e,bore,root,tip,m,H,outpc,g,gap,shift,op}=d;
+ const st=d.err.length?'bad':d.warn.length?'warn':'';
+ el('status').textContent=st==='bad'?'需修改':st==='warn'?'有提醒':'初筛通过';el('status').className='status '+st;
+ rows('dims',[['针齿数 / 摆线轮齿数',n+' / '+z,'hot'],['针齿阵列间隔',fmt(360/n,4)+'°'],['针齿分布圆半径',fmt(R)],['齿顶圆直径',tip>0&&K<1?'Ø'+fmt(2*tip,4):'—'],['齿根圆直径',root>0&&K<1?'Ø'+fmt(2*root,4):'—'],['输出孔直径','Ø'+fmt(2*H,5),'hot'],['输出孔分布半径',fmt(outpc/2)],['输出孔阵列间隔',fmt(360/m,4)+'°'],['两片厚度合计',fmt(2*d.thk)]]);
+ rows('checks',d.checks);el('checknote').textContent='¹ 按齿根圆保守估计。K 无量纲，其余为 mm。薄壁提醒线为 1 mm，未校核强度。';
+ rows('phase',d.same!==null?[['A / B 偏心方向','0° / 180°'],['复用 A 片，整片转角','+'+fmt(d.same,5)+'°'],['孔系额外预转','0°']]:[['A / B 偏心方向','0° / 180°'],['B 片轮廓转角','−'+fmt(shift,5)+'°'],['B 片孔系预转角','+'+fmt(shift,5)+'°']]);
+ stats([['减速比',z+' ∶ 1'],['电机转速 · rpm',fmt(rpm*z,2)],['输出转速 · rpm',rpm?'−'+fmt(rpm,2):'0']]);
+ el('holemath').innerHTML=`<p>孔径 = 输出销外径 + 2 × 偏心距 + 2 × 单边间隙</p><h3 style="margin:5px 0;color:#175dbe">${op} + 2 × ${e} + 2 × ${gap} = ${fmt(2*H,5)} mm</h3><p>销中心与对应孔中心的距离始终为 ${e} mm。孔边只多留 ${gap} mm，不能把偏心距算两次。</p>`;
+ const low=max(bore+2*H,2*H/sin(Math.PI/m)),high=min(2*(root-H),2*(R-d.r)-op);
+ if(K<1&&d.rho>d.rp){
+  const fit=low<high?`<b>${fmt(low,4)} &lt; Do &lt; ${fmt(high,4)} mm</b>`:'<b class="red">当前无可用区间，先减小孔径或增大针齿圈。</b>';
+  el('holemath').innerHTML+=`<p style="margin-top:9px">按当前孔数与保守齿根圆，输出销分布圆直径需满足</p>${fit}<p>这里只排除相交，尚未留强度余量。分布圆靠近下限时看轴承孔和邻孔，靠近上限时看齿根与外针。</p>`;
+ }
+ setValid(d.ok);
+ if(!d.ok){note('bad','先改这几项',d.err);return}
+ try{localStorage.setItem(key,JSON.stringify(p))}catch{}
+ if(d.warn.length)note('warn','几何初筛提醒',d.warn);
+ else note('','观察输出销与孔的相对运动', [`输出孔跟随摆线轮，金色销跟随输出架。输入转一圈，输出反向转 ${fmt(360/z,4)}°。${d.same!==null?'这组参数允许两片使用相同的零件。':'这组参数需要单独设置 B 片孔系相位。'}`]);
+ el('eqX').textContent=sw(d,'cos');el('eqY').textContent=sw(d,'sin');
+ el('probe').innerHTML=`<strong>画好后量这两个点</strong>在 t = 0 处，轮廓位于 +X 轴齿根，距原点 ${fmt(root,5)} mm。第一个齿顶在逆时针 ${fmt(shift,5)}°，距原点 ${fmt(tip,5)} mm。这里的原点随摆线轮偏心运动。`;
+ const variant=d.same===null?
+ `<b>给 B 片另建配置。</b> 当前孔数和齿数无法靠转动相同零件匹配。保留 A 的齿廓，仅把首个输出孔绕轮心逆时针转 180° / ${z}（约 ${fmt(shift,6)}°），让整个孔阵列跟随。装配时把整个 B 片相对 A 片顺时针转同样角度。孔系方向对齐，两个轮心仍相距 ${fmt(2*e,5)} mm。`:
+ `<b>这组尺寸只需一张摆线轮零件图。</b> 插入第二个 A 片，放到相反的偏心段上。保持同一面朝向观察者，绕 B 片自身轴线相对 A 片逆时针转 ${fmt(d.same,6)}°。不单独转孔系。这个角度等于 ${Math.round(d.same*m/360)} 个孔距，对齿廓则相当于错开半齿。不要把零件翻面。`;
+ const steps=[
+ ['固定针齿壳',`另建固定件，以主轴 O 为原点，先画 Ø${od} 外廓和 Ø${pc} 构造圆。第一根针中心在 (${fmt(R,5)}, 0)，接触外径 Ø${pin}。圆周阵列 ${n} 根，等间距铺满 360°。若用滚套，壳体支承孔按内销配合另定。`],
+ ['建立 A 片',`在独立零件中，用左侧两段方程画轮廓，沿轴向拉伸 ${d.thk} mm。在轮心 C 切 Ø${bore} 轴承孔。以 C 画 Ø${outpc} 构造圆，+X 上放首个 Ø${fmt(2*H,5)} 输出过孔，圆周阵列 ${m} 个并贯穿。`],
+ ['放置偏心轴及 A 片',`在装配体中，针齿壳固定。两个偏心段轴线间距 ${fmt(2*e,5)} mm，各自距主轴 ${e} mm。输入零位时，A 片中心在 (+${e}, 0)，其轮廓的 t = 0 齿根朝 +X。B 片中心在 (−${e}, 0)。`],
+ ['对正 B 片',variant],
+ ['装输出架并手动检查',`输出架绕 O 转，销分布圆 Ø${outpc}，接触直径 Ø${op}，共 ${m} 根，首根在 +X。两盘孔心彼此错开 ${fmt(2*e,5)} mm，输出销穿过两孔。不要把销和过孔作同心配合。两片轴向错层，另留垫片和端隙。手动扫一周，核对输出角为 −${fmt(360/z,5)}°，并做全周干涉检查。`]
+ ];
+ el('guide').innerHTML='<ol class="steps">'+steps.map(([title,p],j)=>`<li><span class="index">0${j+1}</span><h3>${title}</h3><p>${p}</p></li>`).join('')+'</ol>';
+ buildFigure(d);move()
+}
+function buildFigure(d){
+ const {od,n,z,R,pin,m,H,bore,L,op,shift}=d;
+ const s=d.s=370/od,rf=R*s,pr=pin*s/2,rr=op*s/2;
+ const pts=(r,deg)=>[r*cos(deg*rad),-r*sin(deg*rad)];
+ const ring=(x,y,r)=>`M${x-r},${y}a${r},${r} 0 1 0 ${2*r},0a${r},${r} 0 1 0 ${-2*r},0z`;
+ let path='';
+ const samples=max(1080,100*z);
+ for(let i=0;i<samples;i++){
+    const p=profile(d,TAU*i/samples);path+=(i?'L':'M')+(s*p[0]).toFixed(3)+','+(-s*p[1]).toFixed(3)
+ }
+ path+='Z'+ring(0,0,s*bore/2);
+ let ticks='',pins='',carrier='';
+ for(let i=0;i<72;i++){
+    const [x,y]=pts(i%9===0?188:190,i*5),[u,v]=pts(194,i*5);
+    ticks+=`<path d="M${x},${y}L${u},${v}" stroke="${i%9===0?'#56768e':'#bbcedd'}" stroke-width="${i%9===0?1.5:1}"/>`
+ }
+ for(let j=0;j<n;j++){
+    const [x,y]=pts(rf,360*j/n);
+    pins+=`<g transform="translate(${x},${y})"><circle r="${pr}" fill="url(#metal)" stroke="#52687c" stroke-width="1.45"/><circle r="${pr*0.67}" fill="none" stroke="#8296a6" stroke-width=".75"/><circle r="${min(1.9,pr*0.27)}" fill="#4f6578"/></g>`
+ }
+ for(let j=0;j<m;j++){
+    const [x,y]=pts(L*s,360*j/m);
+    carrier+=`<g transform="translate(${x},${y})"><circle r="${rr}" fill="url(#brass)" stroke="#965015" stroke-width="1.4"/><circle r="${rr*.67}" fill="none" stroke="#c47117" stroke-width="1"/>${j===0&&rr>5?`<text id="pin1" font-size="${min(13,rr*1.25)}" fill="#77410e" text-anchor="middle" y="${min(4,rr*.39)}" font-weight="700">1</text>`:`<circle r="${min(1.8,rr*.28)}" fill="#965015"/>`}</g>`
+ }
+ function plate(name,color,fill,alpha){
+    const phase=name==='B'?shift:0;
+    let data=path;
+    for(let j=0;j<m;j++){const [x,y]=pts(L*s,360*j/m+phase);data+=ring(x,y,H*s)}
+    return `<g id="plate${name}"><path d="${data}" fill="${fill}" fill-rule="evenodd" fill-opacity="${alpha}" stroke="${color}" stroke-width="1.65" stroke-linejoin="round"/><circle r="${L*s}" stroke="${color}" stroke-width="1" stroke-dasharray="4 5" fill="none" opacity=".48"/><path d="M0 0H${(d.root*s).toFixed(4)}" stroke="${color}" stroke-width="1.25" stroke-dasharray="6 4"/><circle cx="${d.root*s}" r="3" fill="${color}"/><circle r="3.4" stroke="#fff" stroke-width="1" fill="${color}"/></g>`
+ }
+ const both=mode==='AB';
+ const stamp=(txt,x,y,color)=>`<text x="${x}" y="${y}" font-size="13.5" text-anchor="middle" fill="${color}" font-weight="600" style="paint-order:stroke;stroke:#f8fbfd;stroke-width:4">${txt}</text>`;
+ el('fig').innerHTML=`
+ <defs>
+ <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#fbfdff"/><stop offset=".53" stop-color="#d1dce6"/><stop offset="1" stop-color="#a2b4c6"/></linearGradient>
+ <linearGradient id="brass" x2=".7" y2="1"><stop stop-color="#ffe3a4"/><stop offset=".55" stop-color="#ffc16b"/><stop offset="1" stop-color="#ed993c"/></linearGradient>
+ <linearGradient id="pblue" x2=".85" y2="1"><stop stop-color="#dbebff"/><stop offset="1" stop-color="#9ec9fa"/></linearGradient>
+ <linearGradient id="pgreen" x2=".8" y2="1"><stop stop-color="#d8faf4"/><stop offset="1" stop-color="#85d6c8"/></linearGradient>
+ </defs>
+ ${ticks}<circle r="185" stroke="#8099ab" stroke-width="1.5" fill="#e7eef5" fill-opacity=".68"/>
+ <circle r="${rf}" fill="none" stroke="#687f94" stroke-width="1.1" stroke-dasharray="6 5"/>
+ <path d="M-201 0H205M0-197V198" stroke="#8ca5b9" stroke-width=".85" stroke-dasharray="11 4 2 4"/>
+ ${mode==='B'?'':plate('A','#1b61b5','url(#pblue)',both?.54:.96)}
+ ${mode==='A'?'':plate('B','#007a68','url(#pgreen)',both?.32:.96)}
+ ${pins}<g id="outframe"><path d="M0 0H${L*s}" stroke="#ba6d1b" stroke-width="1.3" opacity=".78"/>${carrier}</g>
+ <path d="M-8 0H8M0-8V8" stroke="#233c50" stroke-width="1.15"/><circle r="1.8" fill="#19354e"/>
+ ${stamp('O',-11,17,'#28435a')}${stamp('+X',222,4,'#4a657b')}${stamp('+Y',0,-205,'#4a657b')}
+ <g fill="none" stroke="#899fb0" stroke-width="1"><path d="M-185 6V211M185 6V211" stroke-dasharray="4 4"/><path d="M-185 205H-46M46 205H185M-178 201L-185 205L-178 209M178 201L185 205L178 209"/></g>
+ ${stamp('Ø '+fmt(od,4),0,210,'#324e67')}
+ <path d="M${rf} 0 L195 -55 H244" fill="none" stroke="#6d8294" stroke-width="1"/>
+ ${stamp('Ø'+fmt(pin,3),220,-62,'#384e61')}`;
+ el('hud').innerHTML=`${n} 针 / ${z} 齿<br>PCD ${fmt(d.pc,4)} mm`;
+}
+function move(){
+ if(!D?.ok)return;
+ const d=D, a=theta*rad,ox=d.s*d.e*cos(a),oy=-d.s*d.e*sin(a),spin=-theta/d.z;
+ el('plateA')?.setAttribute('transform',`translate(${ox} ${oy}) rotate(${-spin})`);
+ el('plateB')?.setAttribute('transform',`translate(${-ox} ${-oy}) rotate(${d.shift-spin})`);
+ el('outframe').setAttribute('transform',`rotate(${-spin})`);
+ el('pin1')?.setAttribute('transform',`rotate(${spin})`);
+ const progress=theta===0?0:theta%360||360;
+ el('angle').value=progress;el('read').textContent=progress.toFixed(1)+'°';
+ el('motion').innerHTML=`输入累计 <b>${fmt(theta,1)}°</b>　输出架 <b>${fmt(spin,2)}°</b>　<span>逆时针为正，慢放仅示意运动。</span>`;
+}
+function frame(t){
+ if(!playing)return;
+ if(last)theta+=min(t-last,60)*.06;
+ last=t;move();timer=requestAnimationFrame(frame)
+}
+function stop(){
+ playing=false;last=0;if(timer!==null)cancelAnimationFrame(timer);timer=null;el('play').textContent='▶ 慢放'
+}
+el('play').addEventListener('click',()=>{
+ if(playing){stop();return}
+ if(!D?.ok)return;playing=true;el('play').textContent='Ⅱ 暂停';timer=requestAnimationFrame(frame)
+});
+el('zero').onclick=()=>{stop();theta=0;move()};
+el('angle').oninput=e=>{stop();theta=Number(e.target.value);move()};
+el('modes').onclick=e=>{
+ const b=e.target.closest('button');if(!b||!D?.ok)return;mode=b.dataset.mode;
+ document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));buildFigure(D);move()
+};
+el('params').addEventListener('input',()=>{stop();theta=0;update()});
+el('reset').onclick=()=>{
+ stop();theta=0;mode='A';fields.forEach(([id,,,val])=>el(id).value=val);
+ document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.mode==='A')));
+ update()
+};
+for(const b of document.querySelectorAll('[data-go]'))b.onclick=()=>el(b.dataset.go).scrollIntoView({block:'start'});
+for(const b of document.querySelectorAll('[data-copy]')){
+ const text=b.textContent;
+ b.onclick=async()=>{
+    const code=el(b.dataset.copy),str=code.textContent;
+    if(!D?.ok||!str)return;
+    let ok=false;
+    try{await navigator.clipboard.writeText(str);ok=true}catch{
+       const range=document.createRange();range.selectNodeContents(code);
+       const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);
+       try{ok=document.execCommand('copy')}catch{}
+       if(ok)sel.removeAllRanges()
+    }
+    b.textContent=ok?'已复制 ✓':'已选中，按 Ctrl+C';setTimeout(()=>b.textContent=text,1800)
+ }
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+update();
+</script></body></html>

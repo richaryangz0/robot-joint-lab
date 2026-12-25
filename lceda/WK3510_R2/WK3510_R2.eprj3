@@ -1,0 +1,139 @@
+{
+  "name": "WK3510_R2",
+  "owner_uuid": "",
+  "creator_uuid": "",
+  "created_at": "2026-12-23 17:51:18",
+  "updated_at": "2026-12-23 17:51:18",
+  "modifier_uuid": "",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 2,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "3fdeab6c0e6e5d13": {
+        "uuid": "3fdeab6c0e6e5d13",
+        "title": "WK3510_Main",
+        "zIndex": 1
+      },
+      "c3163deda6fe51e4": {
+        "uuid": "c3163deda6fe51e4",
+        "title": "WK3510_Output",
+        "zIndex": 2
+      }
+    },
+    "schematics": {
+      "3c9d47580d0a5224": {
+        "uuid": "3c9d47580d0a5224",
+        "name": "Drive",
+        "board": "3fdeab6c0e6e5d13",
+        "source": "",
+        "version": "1798023230696",
+        "updateTime": 1798023230696
+      },
+      "9a957ff5bd065b7f": {
+        "uuid": "9a957ff5bd065b7f",
+        "name": "Output",
+        "board": "c3163deda6fe51e4",
+        "source": "",
+        "version": "1798019478095",
+        "updateTime": 1798019478095
+      }
+    },
+    "sheets": {
+      "3d97070eead658d3": {
+        "uuid": "3d97070eead658d3",
+        "title": "01_MCU_CAN",
+        "schematic_uuid": "3c9d47580d0a5224",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798023229921",
+        "updateTime": 1798023229921
+      },
+      "6bfed43855a7572a": {
+        "uuid": "6bfed43855a7572a",
+        "title": "02_Drive",
+        "schematic_uuid": "3c9d47580d0a5224",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798019478095",
+        "updateTime": 1798019478095
+      },
+      "0a3b6a3e4c9d5b74": {
+        "uuid": "0a3b6a3e4c9d5b74",
+        "title": "03_Sense_SPI",
+        "schematic_uuid": "3c9d47580d0a5224",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798019478095",
+        "updateTime": 1798019478095
+      },
+      "2fa53afa47f559c7": {
+        "uuid": "2fa53afa47f559c7",
+        "title": "04_USB",
+        "schematic_uuid": "3c9d47580d0a5224",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798023230696",
+        "updateTime": 1798023230696
+      },
+      "502fff8cf7175412": {
+        "uuid": "502fff8cf7175412",
+        "title": "05_Output_FPC",
+        "schematic_uuid": "3c9d47580d0a5224",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798019478095",
+        "updateTime": 1798019478095
+      },
+      "8e3b817b21cd5d76": {
+        "uuid": "8e3b817b21cd5d76",
+        "title": "01_Output_Encoder",
+        "schematic_uuid": "9a957ff5bd065b7f",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798019478095",
+        "updateTime": 1798019478095
+      }
+    },
+    "pcbs": {
+      "8461406c0c845b71": {
+        "uuid": "8461406c0c845b71",
+        "title": "WK3510_Main",
+        "board": "3fdeab6c0e6e5d13",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798019550478",
+        "updateTime": 1798019550478
+      },
+      "dcbff515b8225a1c": {
+        "uuid": "dcbff515b8225a1c",
+        "title": "WK3510_Output",
+        "board": "c3163deda6fe51e4",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798019572181",
+        "updateTime": 1798019572181
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": ""
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}

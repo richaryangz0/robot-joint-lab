@@ -1,0 +1,112 @@
+{
+  "name": "WK3510_R0",
+  "owner_uuid": "",
+  "creator_uuid": "",
+  "created_at": "2026-12-23 15:09:29",
+  "updated_at": "2026-12-23 15:09:29",
+  "modifier_uuid": "",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "674babe7ce6e5cdc": {
+        "uuid": "674babe7ce6e5cdc",
+        "title": "WK3510_Main",
+        "zIndex": 1
+      },
+      "fde2ab21bd865a17": {
+        "uuid": "fde2ab21bd865a17",
+        "title": "WK3510_Sensor",
+        "zIndex": 2
+      }
+    },
+    "schematics": {
+      "f569db91b05e5887": {
+        "uuid": "f569db91b05e5887",
+        "name": "Drive",
+        "board": "674babe7ce6e5cdc",
+        "source": "",
+        "version": "1798010857212",
+        "updateTime": 1798010857212
+      },
+      "d9eb27fac5d25933": {
+        "uuid": "d9eb27fac5d25933",
+        "name": "Encoder",
+        "board": "fde2ab21bd865a17",
+        "source": "",
+        "version": "1798009769356",
+        "updateTime": 1798009769356
+      }
+    },
+    "sheets": {
+      "4ca5237f617754c6": {
+        "uuid": "4ca5237f617754c6",
+        "title": "01_MCU_CAN",
+        "schematic_uuid": "f569db91b05e5887",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798009769356",
+        "updateTime": 1798009769356
+      },
+      "d73efd7042fd544f": {
+        "uuid": "d73efd7042fd544f",
+        "title": "02_Drive",
+        "schematic_uuid": "f569db91b05e5887",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798009769356",
+        "updateTime": 1798009769356
+      },
+      "ff0c9f20e4bf5933": {
+        "uuid": "ff0c9f20e4bf5933",
+        "title": "03_Sense_SPI",
+        "schematic_uuid": "f569db91b05e5887",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798009769356",
+        "updateTime": 1798009769356
+      },
+      "3ef7f9a5e92454d9": {
+        "uuid": "3ef7f9a5e92454d9",
+        "title": "04_Mag",
+        "schematic_uuid": "d9eb27fac5d25933",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798009769356",
+        "updateTime": 1798009769356
+      }
+    },
+    "pcbs": {
+      "98c5f99ad2a4973e": {
+        "uuid": "98c5f99ad2a4973e",
+        "title": "PCB1",
+        "board": "674babe7ce6e5cdc",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798010857631",
+        "updateTime": 1798010857631
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": ""
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}

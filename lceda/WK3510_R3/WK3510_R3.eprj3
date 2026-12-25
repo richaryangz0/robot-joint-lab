@@ -1,0 +1,157 @@
+{
+  "name": "WK3510_R3",
+  "owner_uuid": "",
+  "creator_uuid": "",
+  "created_at": "2026-12-23 19:07:10",
+  "updated_at": "2026-12-23 19:07:10",
+  "modifier_uuid": "",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 2,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "bc119096255e5536": {
+        "uuid": "bc119096255e5536",
+        "title": "WK3510_Main",
+        "zIndex": 1
+      },
+      "025e60d530555058": {
+        "uuid": "025e60d530555058",
+        "title": "WK3510_Output",
+        "zIndex": 2
+      }
+    },
+    "schematics": {
+      "478349f44e9c53ae": {
+        "uuid": "478349f44e9c53ae",
+        "name": "Drive",
+        "board": "bc119096255e5536",
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      },
+      "720bff68cd7051cf": {
+        "uuid": "720bff68cd7051cf",
+        "name": "Output",
+        "board": "025e60d530555058",
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      }
+    },
+    "sheets": {
+      "6c8eea3756b85547": {
+        "uuid": "6c8eea3756b85547",
+        "title": "01_MCU_CAN",
+        "schematic_uuid": "478349f44e9c53ae",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      },
+      "9fc6e7c820dc5039": {
+        "uuid": "9fc6e7c820dc5039",
+        "title": "02_Drive",
+        "schematic_uuid": "478349f44e9c53ae",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      },
+      "bd22b9ed4ef4528c": {
+        "uuid": "bd22b9ed4ef4528c",
+        "title": "03_Sense_SPI",
+        "schematic_uuid": "478349f44e9c53ae",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      },
+      "33b3ba60cbfc5c89": {
+        "uuid": "33b3ba60cbfc5c89",
+        "title": "04_USB",
+        "schematic_uuid": "478349f44e9c53ae",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      },
+      "84fae4d0bcf2506a": {
+        "uuid": "84fae4d0bcf2506a",
+        "title": "05_Output_FPC",
+        "schematic_uuid": "478349f44e9c53ae",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      },
+      "bc4c7572d6db5da4": {
+        "uuid": "bc4c7572d6db5da4",
+        "title": "06_Buttons_CAN",
+        "schematic_uuid": "478349f44e9c53ae",
+        "zIndex": 6,
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      },
+      "a1261c06e2e15283": {
+        "uuid": "a1261c06e2e15283",
+        "title": "07_Power",
+        "schematic_uuid": "478349f44e9c53ae",
+        "zIndex": 7,
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      },
+      "7d4db9a20ad85e60": {
+        "uuid": "7d4db9a20ad85e60",
+        "title": "01_Output_Encoder",
+        "schematic_uuid": "720bff68cd7051cf",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798024030242",
+        "updateTime": 1798024030242
+      }
+    },
+    "pcbs": {
+      "008950f4ae275415": {
+        "uuid": "008950f4ae275415",
+        "title": "WK3510_Main",
+        "board": "bc119096255e5536",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798024124077",
+        "updateTime": 1798024124077
+      },
+      "48540cf77ba15bc2": {
+        "uuid": "48540cf77ba15bc2",
+        "title": "WK3510_Output",
+        "board": "025e60d530555058",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798024142932",
+        "updateTime": 1798024142932
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": ""
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}
