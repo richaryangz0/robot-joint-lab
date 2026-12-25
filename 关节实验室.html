@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关节实验室 · Robot Joint Lab</title>
+  <link rel="stylesheet" href="web/lab.css">
+  <script src="web/models.js" defer></script>
+  <script src="web/lab.js" defer></script>
+  <script src="web/torque.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="3.8">
+          <path id="coil" d="M10 10 Q20 -3 30 10 L24 16 Q20 12 16 16 Z" stroke-linejoin="round"/>
+          <use href="#coil" transform="rotate(120 20 20)"/><use href="#coil" transform="rotate(240 20 20)"/>
+        </g><circle cx="20" cy="20" r="3.5" fill="currentColor"/>
+      </svg>
+      <div>关节实验室<small>ROBOT JOINT LAB</small></div>
+    </div>
+    <nav aria-label="实验选择">
+      <a href="#field" aria-current="page">旋转磁场</a><a href="#torque">转矩实验</a><a href="#lever">持重与精度</a><a href="#photos">电机实物</a>
+    </nav>
+    <span class="offline">离线实验</span>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>请允许浏览器在本地执行 JavaScript 后重新打开。</noscript>
+  <section id="field" aria-labelledby="field-title">
+    <div class="intro">
+      <div class="tag">实验 01　 /　电磁原理</div>
+      <h1 id="field-title">三相电流如何产生旋转磁场？</h1>
+      <p>拖动相角，观察三支彩色箭头的方向和长度。再交换 B、C 两相，看看合成矢量怎么转。</p>
+    </div>
+    <div class="layout">
+      <article class="panel field-chart">
+        <div class="heading"><h2>空间合成</h2><span class="legend"><i></i>合成矢量 s</span></div>
+        <div class="paper">
+          <svg id="phasor" viewBox="-200 -185 400 370" role="img" aria-label="按三相绕组磁轴方向投影的电流和合成矢量"></svg>
+        </div>
+        <div class="stats">
+          <div>合成方向<strong id="direction"></strong></div>
+          <div>矢量长度<strong id="magnitude"></strong></div>
+          <div>电流代数和<strong id="total"></strong></div>
+        </div>
+      </article>
+      <article class="panel wave-panel">
+        <div class="heading"><h2>三相电流</h2><span>相电流峰值 0.30 A</span></div>
+        <div class="currents">
+          <span class="a">A <b id="ca"></b></span><span class="b">B <b id="cb"></b></span><span class="c">C <b id="cc"></b></span>
+        </div>
+        <svg id="waves" viewBox="0 0 490 178" role="img" aria-label="三相电流随电角度变化的曲线，竖线指示当前相角"></svg>
+        <div class="controls">
+          <label for="phase">电流相角 φ <output id="angle" for="phase"></output></label>
+          <input id="phase" type="range" min="0" max="360" step="1" value="45">
+          <div class="marks" aria-label="快速选择相角">
+            <button data-deg="0">0°</button><button data-deg="90">90°</button><button data-deg="180">180°</button><button data-deg="270">270°</button><button data-deg="360">360°</button>
+          </div>
+          <div class="actions">
+            <button id="play" class="main-button"><span>播放</span></button>
+            <label class="check"><input type="checkbox" id="swap">交换 B、C 相</label>
+            <button id="reset" class="reset">复位</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="note">
+      <h2 id="note-title">为什么相加不为零？</h2>
+      <p id="note-text"></p>
+      <details><summary>查看当前相角的计算过程</summary>
+        <div class="derivation">
+          <p>以 A 相正磁轴为 0°，逆时针为正。负电流的贡献指向对应磁轴的反方向。所有角度均为电角度。</p>
+          <p id="sum-x" class="math"></p><p id="sum-y" class="math"></p>
+          <p id="clarke" class="math"></p>
+          <p>s 表示绕组方向上的电流投影和。假设三相绕组对称，只考虑空间基波，合成磁动势与 s 成正比。s 的模长以安培表示，不能直接当作气隙磁通密度。演示只改变电流相角，没有计算转子的运动。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section id="torque" hidden aria-labelledby="torque-title">
+    <div class="intro">
+      <div class="tag">实验 02　 /　理想表贴式永磁同步电机</div>
+      <h1 id="torque-title">转过多少度，转矩首次归零？</h1>
+      <p>先记录初始读数。保持电流方向为 90°，从 0° 开始增大机械角，找到第一个零点。然后在原位置切换到“跟随转子”。</p>
+    </div>
+    <div class="layout">
+      <article class="panel">
+        <div class="heading"><h2>从转轴到磁链</h2><span>2 对极 · 逆时针为正</span></div>
+        <div class="paper rotor-paper">
+          <svg id="rotor-dials" viewBox="0 0 500 244" role="img" aria-label="四极转子的机械位置与电流、磁链的电角度"></svg>
+          <div class="rotor-key"><span>转子磁链 d 轴</span><span>电流矢量</span><span>正 q 轴</span></div>
+        </div>
+        <div class="stats">
+          <div>电角差 δ<strong id="lead-value"></strong></div>
+          <div>电磁转矩<strong id="torque-value"></strong></div>
+          <div>三相铜损<strong id="loss-value"></strong></div>
+        </div>
+      </article>
+      <article class="panel torque-inputs">
+        <div class="heading"><h2>改变相对位置</h2><button class="reset" id="motor-reset">复位</button></div>
+        <div class="controls">
+          <div class="photo-select" role="group" aria-label="电流方向模式">
+            <button id="hold-field" aria-pressed="true">固定电流方向</button>
+            <button id="follow-field" aria-pressed="false">跟随转子</button>
+          </div>
+          <label for="rotor-angle">转子机械角 θm <output id="rotor-reading" for="rotor-angle"></output></label>
+          <input id="rotor-angle" type="range" min="0" max="360" step="1" value="0">
+          <div class="marks" id="motor-steps" aria-label="机械角取样点">
+            <button>0°</button><button>30°</button><button>45°</button><button>90°</button><button>180°</button><button>360°</button>
+          </div>
+          <label for="field-angle"><span id="field-label">电流方向 φ</span><output id="field-reading" for="field-angle"></output></label>
+          <input id="field-angle" type="range" min="0" max="360" step="1" value="90">
+          <div class="ends" id="field-range"><span>0°</span><span>360°</span></div>
+          <div class="currents">
+            <span class="a">A <b id="motor-ia"></b></span><span class="b">B <b id="motor-ib"></b></span><span class="c">C <b id="motor-ic"></b></span>
+          </div>
+          <div class="actions">
+            <button id="take-point" class="main-button">记录读数</button>
+            <span id="reading-status" role="status"></span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <article class="note lab-book">
+      <div class="log-head">
+        <h2>实验记录</h2>
+        <div><button id="save-log" class="reset" disabled>下载 CSV</button><button id="clear-log" class="reset" disabled>清空</button></div>
+      </div>
+      <p id="log-hint">试着记录 0°、30°、45°、90° 四组读数。转矩改变时，铜损发生了什么变化？</p>
+      <div id="records" hidden>
+        <table>
+          <caption>本页静态计算，刷新前可下载保存<span>。左右滑动表格查看更多角度</span></caption>
+          <thead><tr><th>模式</th><th>机械角</th><th>转矩 (mN·m)</th><th>铜损 (W)</th><th>电角度</th><th>电流方向</th><th>电角差</th></tr></thead>
+          <tbody id="samples"></tbody>
+        </table>
+      </div>
+      <details>
+        <summary>查看当前读数的推导和参数</summary>
+        <div class="derivation">
+          <p>固定相电流峰值 0.30 A。教学假设为 2 对极，永磁体每相磁链峰值 0.020 Wb，每相电阻 2 Ω，直轴和交轴电感相等。零位时转子磁链与 A 相正磁轴对齐。</p>
+          <p id="motor-angles" class="math"></p>
+          <p id="motor-dq" class="math"></p>
+          <p id="motor-t" class="math"></p>
+          <p id="motor-cu" class="math"></p>
+          <p>沿磁链方向的是 d 轴电流，垂直于磁链的是 q 轴电流。该模型只有 q 轴电流产生转矩，两者都会造成铜损。跟随模式默认让电流超前磁链 90°，可以手动改变这个角差。</p>
+          <p>左图按机械角转动，右图按电角度转动。每个位置都是人为指定的瞬间，正负转矩分别表示逆时针、顺时针的作用趋势。没有求解惯性、加速度、温升或驱动器响应，数值不用于硬件选型。</p>
+        </div>
+      </details>
+    </article>
+  </section>
+  <section id="lever" hidden aria-labelledby="lever-title">
+    <div class="intro">
+      <div class="tag">设计计算　 /　关节力学</div>
+      <h1 id="lever-title">臂长怎样影响力矩和定位误差？</h1>
+      <p>保持负载不变，把臂长从 200 mm 调到 400 mm，比较关节的保持力矩和末端偏移。</p>
+    </div>
+    <div class="layout mechanics">
+      <article class="panel">
+        <div class="heading"><h2>水平持重</h2><span class="ghost">偏角放大 20 倍</span></div>
+        <div class="paper arm-paper">
+          <svg id="arm" viewBox="0 0 570 302" role="img" aria-label="固定关节、水平刚性臂、末端负载和放大的偏转位置"></svg>
+        </div>
+        <div class="stats">
+          <div>保持力矩<strong id="moment"></strong></div><div>末端偏移<strong id="displace"></strong></div>
+        </div>
+      </article>
+      <article class="panel arm-inputs">
+        <div class="heading"><h2>改变工况</h2><button id="lever-reset" class="reset">复位</button></div>
+        <div class="controls">
+          <label for="length">臂长 L <output id="arm-l" for="length"></output></label>
+          <input id="length" type="range" min="100" max="400" value="200" step="10">
+          <div class="ends"><span>100 mm</span><span>400 mm</span></div>
+          <label for="mass">末端质量 m <output id="arm-m" for="mass"></output></label>
+          <input id="mass" type="range" min="0" max="3" value="1" step="0.1">
+          <div class="ends"><span>0 kg</span><span>3 kg</span></div>
+          <label for="error">关节角误差 δ <output id="arm-d" for="error"></output></label>
+          <input id="error" type="range" min="0" max="0.5" value="0.1" step="0.01">
+          <div class="ends"><span>0°</span><span>0.50°</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="note">
+      <h2>一项取决于负载，另一项取决于角度</h2>
+      <p>保持力矩按水平静止状态计算。末端偏移单独计算同一刚性臂偏转前后两个端点的直线距离。把质量设为零，几何误差依然存在。</p>
+      <details><summary>查看公式与假设</summary>
+        <div class="derivation">
+          <p id="torque-eq" class="math"></p><p id="tip-eq" class="math"></p>
+          <p>取重力加速度 9.81 m/s²。假定质量集中于臂端，忽略臂重、弹性变形、摩擦和加速度。计算的是输出轴所需转矩的大小，不能据此判定电机可持续承载的质量。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section id="photos" hidden aria-labelledby="photos-title">
+    <div class="intro">
+      <div class="tag">实物观察　 /　电机结构</div>
+      <h1 id="photos-title">在电机里找出定子和转子</h1>
+      <p>点击照片上的编号，对照结构和作用。两张照片均为公开教学参考，项目样机尚未制作。</p>
+    </div>
+    <div class="layout photos">
+      <article class="panel image-card">
+        <div class="heading"><h2 id="photo-title"></h2><button id="toggle-pins" class="reset" aria-pressed="true">隐藏标记</button></div>
+        <div class="photo-holder">
+          <img id="photo" alt="" src="web/images/outer-rotor.jpg">
+          <div id="pins"></div>
+        </div>
+        <p id="credits"></p>
+      </article>
+      <article class="panel guide">
+        <div class="photo-select">
+          <button id="outer" aria-pressed="true">外转子拆解</button><button id="inner" aria-pressed="false">绕组特写</button>
+        </div>
+        <div id="parts"></div>
+        <p class="hint" id="question"></p>
+      </article>
+    </div>
+  </section>
+  <footer><span>Robot Joint Lab</span><span>离线计算与结构示例 · 无硬件连接</span></footer>
+</main>
+</body>
+</html>
