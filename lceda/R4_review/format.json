@@ -1,0 +1,401 @@
+{
+  "01_MCU_CAN.esch2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.schematic=\"f1ae02c5b8495887\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "schematic",
+        "value": "f1ae02c5b8495887",
+        "docIndex": 38,
+        "docUuid": "6186bbe2e4c9571e",
+        "docType": "SCH_PAGE",
+        "recordIndex": 1231,
+        "fileLine": 1232,
+        "offset": 386588,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "01_Output_Encoder.esch2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.schematic=\"4948159592e45f65\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "schematic",
+        "value": "4948159592e45f65",
+        "docIndex": 15,
+        "docUuid": "09a2cee146005834",
+        "docType": "SCH_PAGE",
+        "recordIndex": 429,
+        "fileLine": 430,
+        "offset": 162143,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "02_Drive.esch2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.schematic=\"f1ae02c5b8495887\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "schematic",
+        "value": "f1ae02c5b8495887",
+        "docIndex": 34,
+        "docUuid": "1e4a4897c54b5269",
+        "docType": "SCH_PAGE",
+        "recordIndex": 956,
+        "fileLine": 957,
+        "offset": 289657,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "03_Sense_SPI.esch2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.schematic=\"f1ae02c5b8495887\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "schematic",
+        "value": "f1ae02c5b8495887",
+        "docIndex": 25,
+        "docUuid": "60cde36731815633",
+        "docType": "SCH_PAGE",
+        "recordIndex": 622,
+        "fileLine": 623,
+        "offset": 187112,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "04_USB.esch2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.schematic=\"f1ae02c5b8495887\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "schematic",
+        "value": "f1ae02c5b8495887",
+        "docIndex": 18,
+        "docUuid": "b6be73a4ea205524",
+        "docType": "SCH_PAGE",
+        "recordIndex": 532,
+        "fileLine": 533,
+        "offset": 170248,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "05_Output_FPC.esch2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.schematic=\"f1ae02c5b8495887\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "schematic",
+        "value": "f1ae02c5b8495887",
+        "docIndex": 12,
+        "docUuid": "d5b5b14db6d859ed",
+        "docType": "SCH_PAGE",
+        "recordIndex": 257,
+        "fileLine": 258,
+        "offset": 77971,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "06_Buttons_CAN.esch2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.schematic=\"f1ae02c5b8495887\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "schematic",
+        "value": "f1ae02c5b8495887",
+        "docIndex": 18,
+        "docUuid": "c86582d2a7fe5101",
+        "docType": "SCH_PAGE",
+        "recordIndex": 347,
+        "fileLine": 348,
+        "offset": 97857,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "07_Power.esch2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.schematic=\"f1ae02c5b8495887\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "schematic",
+        "value": "f1ae02c5b8495887",
+        "docIndex": 38,
+        "docUuid": "81df0265c7985370",
+        "docType": "SCH_PAGE",
+        "recordIndex": 752,
+        "fileLine": 753,
+        "offset": 229729,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "WK3510_Main.epcb2": {
+    "summary": {
+      "error": 8,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_DANGLING": 8,
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "PAD_NET 指向的封装内图元 \"cbe45d6d3ce4efbbe96\" 不存在",
+        "hint": "复合 id = 元件 id + 封装内局部 id（封装文档段内也可能是裸局部 id）；确认该子图元随元件一起写出。",
+        "field": "id[3]",
+        "value": "cbe45d6d3ce4efbbe96",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 4688,
+        "fileLine": 4689,
+        "offset": 1417084,
+        "type": "PAD_NET",
+        "id": "[\"PAD_NET\",\"cbe45d6d3ce4efbb\",\"e96\",\"e96\"]"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "PAD_NET 指向的封装内图元 \"cbe45d6d3ce4efbbe97\" 不存在",
+        "hint": "复合 id = 元件 id + 封装内局部 id（封装文档段内也可能是裸局部 id）；确认该子图元随元件一起写出。",
+        "field": "id[3]",
+        "value": "cbe45d6d3ce4efbbe97",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 4689,
+        "fileLine": 4690,
+        "offset": 1417266,
+        "type": "PAD_NET",
+        "id": "[\"PAD_NET\",\"cbe45d6d3ce4efbb\",\"e97\",\"e97\"]"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "PAD_NET 指向的封装内图元 \"cbe45d6d3ce4efbbe98\" 不存在",
+        "hint": "复合 id = 元件 id + 封装内局部 id（封装文档段内也可能是裸局部 id）；确认该子图元随元件一起写出。",
+        "field": "id[3]",
+        "value": "cbe45d6d3ce4efbbe98",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 4690,
+        "fileLine": 4691,
+        "offset": 1417448,
+        "type": "PAD_NET",
+        "id": "[\"PAD_NET\",\"cbe45d6d3ce4efbb\",\"e98\",\"e98\"]"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "PAD_NET 指向的封装内图元 \"cbe45d6d3ce4efbbe99\" 不存在",
+        "hint": "复合 id = 元件 id + 封装内局部 id（封装文档段内也可能是裸局部 id）；确认该子图元随元件一起写出。",
+        "field": "id[3]",
+        "value": "cbe45d6d3ce4efbbe99",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 4691,
+        "fileLine": 4692,
+        "offset": 1417630,
+        "type": "PAD_NET",
+        "id": "[\"PAD_NET\",\"cbe45d6d3ce4efbb\",\"e99\",\"e99\"]"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "PAD_NET 指向的封装内图元 \"cbe45d6d3ce4efbbe100\" 不存在",
+        "hint": "复合 id = 元件 id + 封装内局部 id（封装文档段内也可能是裸局部 id）；确认该子图元随元件一起写出。",
+        "field": "id[3]",
+        "value": "cbe45d6d3ce4efbbe100",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 4692,
+        "fileLine": 4693,
+        "offset": 1417812,
+        "type": "PAD_NET",
+        "id": "[\"PAD_NET\",\"cbe45d6d3ce4efbb\",\"e100\",\"e100\"]"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "PAD_NET 指向的封装内图元 \"cbe45d6d3ce4efbbe101\" 不存在",
+        "hint": "复合 id = 元件 id + 封装内局部 id（封装文档段内也可能是裸局部 id）；确认该子图元随元件一起写出。",
+        "field": "id[3]",
+        "value": "cbe45d6d3ce4efbbe101",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 4693,
+        "fileLine": 4694,
+        "offset": 1417996,
+        "type": "PAD_NET",
+        "id": "[\"PAD_NET\",\"cbe45d6d3ce4efbb\",\"e101\",\"e101\"]"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "PAD_NET 指向的封装内图元 \"cbe45d6d3ce4efbbe102\" 不存在",
+        "hint": "复合 id = 元件 id + 封装内局部 id（封装文档段内也可能是裸局部 id）；确认该子图元随元件一起写出。",
+        "field": "id[3]",
+        "value": "cbe45d6d3ce4efbbe102",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 4694,
+        "fileLine": 4695,
+        "offset": 1418180,
+        "type": "PAD_NET",
+        "id": "[\"PAD_NET\",\"cbe45d6d3ce4efbb\",\"e102\",\"e102\"]"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "PAD_NET 指向的封装内图元 \"cbe45d6d3ce4efbbe103\" 不存在",
+        "hint": "复合 id = 元件 id + 封装内局部 id（封装文档段内也可能是裸局部 id）；确认该子图元随元件一起写出。",
+        "field": "id[3]",
+        "value": "cbe45d6d3ce4efbbe103",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 4695,
+        "fileLine": 4696,
+        "offset": 1418364,
+        "type": "PAD_NET",
+        "id": "[\"PAD_NET\",\"cbe45d6d3ce4efbb\",\"e103\",\"e103\"]"
+      },
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.board=\"fb730d1f09295bbb\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "board",
+        "value": "fb730d1f09295bbb",
+        "docIndex": 148,
+        "docUuid": "c89dc9766ada5bd7",
+        "docType": "PCB",
+        "recordIndex": 3670,
+        "fileLine": 3671,
+        "offset": 1095668,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  },
+  "WK3510_Output.epcb2": {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "problems": [
+      {
+        "severity": "info",
+        "code": "REF_UNVERIFIABLE",
+        "message": "META.board=\"5baadc6cfaae516b\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+        "field": "board",
+        "value": "5baadc6cfaae516b",
+        "docIndex": 15,
+        "docUuid": "0738ac059eff5e40",
+        "docType": "PCB",
+        "recordIndex": 429,
+        "fileLine": 430,
+        "offset": 155494,
+        "type": "META",
+        "id": "META"
+      }
+    ]
+  }
+}

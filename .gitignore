@@ -33,3 +33,12 @@ data/raw/
 *-backups/
 .DS_Store
 Thumbs.db
+
+# Generated engineering caches and local recovery copies
+slprj/
+*.slxc
+*.mexw64
+*_backup/
+*.pdb
+test_guard
+test_guard.exe

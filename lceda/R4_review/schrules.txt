@@ -1,0 +1,628 @@
+[FAIL] 01_MCU_CAN: 3 ERROR(s), 115 WARN(s)
+  ERROR [SCH-SH-01] Missing standard Drawing-Symbol_A4 frame at (0,0)
+  ERROR [SCH-BX-01] No module partition RECT boxes found on sheet
+  WARN  [SCH-BX-06] Title 'WK3510    /    01     主控' style mismatch: color=#164A66 sz=17 bold=True
+  WARN  [SCH-BX-06] Title 'R4    •    原理评审稿    /   ' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title '单片机直焊  /  STM32G474CET6 ' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-BX-06] Title 'ROBOT JOINT LAB     /   ' style mismatch: color=#164A66 sz=9 bold=True
+  WARN  [SCH-BX-06] Title '主板七页同名网相连，跨板只经排线    ·   ' style mismatch: color=#566B7C sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'A    控制与反馈分配' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'PA0、PA1  同步采样相电流      PA' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PB10  预留低有效 TIM1 刹车，PB1 ' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PB11  只读取外部许可，不驱动该网络' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PB3/4/5 接 SPI3，PB6 软件片选，' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '空脚为预留或 NC，投板前逐脚复核。' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'B    稳压与四针 SWD' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '5V_SYS 由 07 页 U14 选出。USB' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'H1.1 仅供目标电压参考，严禁外灌 5 V。' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PB8 只接第 06 页的 R2 下拉。' style mismatch: color=#A64229 sz=8 bold=False
+  WARN  [SCH-BX-06] Title 'C    CAN 与外部时钟' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '两只 CAN 座见第 06 页，同一对差分线直通' style mismatch: color=#374F65 sz=8.7 bold=False
+  WARN  [SCH-BX-06] Title 'SW3 只切换 120 Ω，两个端口始终连通。' style mismatch: color=#374F65 sz=8.7 bold=False
+  WARN  [SCH-BX-06] Title '中间节点 OFF，物理末端按需 ON。' style mismatch: color=#374F65 sz=8.7 bold=False
+  WARN  [SCH-BX-06] Title '断电切换，不含 CAN 总线浪涌保护。' style mismatch: color=#A64229 sz=8.7 bold=False
+  WARN  [SCH-NF-02] Wire b366ec27221052ec has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b3d900ef2b375206 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire aa5bda4f2daa50c1 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8c722dbec88b5a60 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d1530f11543a530a has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire fa6276f5f31559c4 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 10b470e5212f53ff has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire defd1b49870655c3 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 44dc5159e3075ce2 has bare NETLABEL 'A3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 34d81d825a575372 has bare NETLABEL 'A3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 10edbda62e945ec5 has bare NETLABEL 'XT_IN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a8dcd8c75d7a54ac has bare NETLABEL 'XT_OUT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5dffd9c9e1c85ea2 has bare NETLABEL 'NRST' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8a3711163c275908 has bare NETLABEL 'BOOT0' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 76d8f576e3695e5e has bare NETLABEL 'SWDIO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 12e1f17510e85988 has bare NETLABEL 'SWCLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 131687ed0cab571a has bare NETLABEL 'nUSB_VBUS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6a05f166d2185423 has bare NETLABEL 'LED_N' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c58f8fce91445fe1 has bare NETLABEL 'ARM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire acb7a80786f45cf9 has bare NETLABEL 'nFAULT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 70d1fa3f9034525b has bare NETLABEL 'PWM_U' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 437d265293c856e0 has bare NETLABEL 'PWM_V' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 85edee7af8595953 has bare NETLABEL 'PWM_W' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 49da447876675cff has bare NETLABEL 'CAN_RX' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2901f9e04e1f519a has bare NETLABEL 'CAN_TX' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d0afce1fc62350ea has bare NETLABEL 'nSLEEP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b53cb6d9e116585b has bare NETLABEL 'nRESET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d5dfbdc8a5b2534c has bare NETLABEL 'IU_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 41150836e8fb5aa0 has bare NETLABEL 'IV_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5875c973d208524f has bare NETLABEL 'VM_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b4804c40a7955e86 has bare NETLABEL 'ENC_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c2b8d070182d5738 has bare NETLABEL 'ENC_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire eb995ace2ff5526e has bare NETLABEL 'ENC_MISO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire bebcf372a07e592f has bare NETLABEL 'ENC_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2579f1acaf2f5fb3 has bare NETLABEL 'USB_DP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 871470d4a7fc5c14 has bare NETLABEL 'USB_DM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire de0f0c071e85567a has bare NETLABEL 'PERMIT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 75c40b0dcc5e50ef has bare NETLABEL 'O_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 91b963039b5e5bea has bare NETLABEL 'O_MISO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire e35f22aa938f5fe9 has bare NETLABEL 'O_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 02eff8a2c5dc5809 has bare NETLABEL 'O_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1558a21524025867 has bare NETLABEL '5V_SYS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d6e94c83b68f50c6 has bare NETLABEL '5V_SYS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1c7cf719706956ad has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4402211a69e85fd5 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 895c5b08423e50bd has bare NETLABEL '5V_SYS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 881a0282df1953b5 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 641ae95a81e95de5 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 15923f94de27520a has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 03831eb1e86c5d90 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5a150c4e5acd5c3b has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 7812956aeaff5d2a has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4a46a64cdf6152ed has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 649784eb37cb5412 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a37ea1e299a75852 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f5c81aad28885138 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 71fff4ccd1ac5f54 has bare NETLABEL 'A3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4d615d27fd41517c has bare NETLABEL 'A3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 7c331dd0f21054c8 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6fa2d61b046957e3 has bare NETLABEL 'A3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8a7d02e1c3cc5517 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire aec8d9ead4b05672 has bare NETLABEL 'A3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d12cb08ca23451c6 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 16d8d23e38565b5c has bare NETLABEL 'A3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 24109d3dba8b503d has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 01861c0e612c5138 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1cd1927cacb65ba9 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 3348cf2bcf1a5bff has bare NETLABEL 'NRST' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ddd617aa5f36573f has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ef1b1f197a7b51e2 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 81064fea3c6d5e2a has bare NETLABEL 'SWDIO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6b602f9d2f725b45 has bare NETLABEL 'SWCLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 688e2870d40a5b47 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 304d372c41c45756 has bare NETLABEL 'CAN_TX' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire da912f2d4f8b5ae2 has bare NETLABEL 'CAN_RX' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 79b5f9bdac3f5446 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2e8576ed85db5e0e has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 08e17e5585ec5295 has bare NETLABEL 'CAN_H' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 7bc09b3218375142 has bare NETLABEL 'CAN_L' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire eef15c5cdfdb5a81 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ac578d526d7e54d5 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 75742bc63d1952e9 has bare NETLABEL 'CAN_TX' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a4d352106b1c5aba has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b8f1526cec0051cb has bare NETLABEL 'CAN_H' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a998117a6b9a50b8 has bare NETLABEL 'TERM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire cffd152fcf315127 has bare NETLABEL 'TERM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire eace8a1b9fb55010 has bare NETLABEL 'CAN_L' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 3f02aa83e3435b06 has bare NETLABEL 'XT_IN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6363e56f468150cc has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 635d3a46786f505a has bare NETLABEL 'XT_OUT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 74a7316d0f335bfd has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d24c1e2467fc5c6f has bare NETLABEL 'XT_IN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a731cd0c3cd758f2 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 126a85bf37ce56db has bare NETLABEL 'XT_OUT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2576d0fea2d952a2 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  ERROR [SCH-PL-01] 26 element/wire point(s) off 5-unit grid (e.g. [('C4', 590, -489), ('C5', 590, -543), ('C6', 815, -489)]) [SCH-AP-02]
+[FAIL] 02_Drive: 3 ERROR(s), 95 WARN(s)
+  WARN  [SCH-SH-04] Sheet name '02_Drive' does not match '<Seq>_<UPPER_SNAKE>'
+  ERROR [SCH-SH-01] Missing standard Drawing-Symbol_A4 frame at (0,0)
+  ERROR [SCH-BX-01] No module partition RECT boxes found on sheet
+  WARN  [SCH-BX-06] Title 'WK3510    /    02     三相' style mismatch: color=#164A66 sz=17 bold=True
+  WARN  [SCH-BX-06] Title 'R4    •    原理评审稿    /   ' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title '12 V 台架母线  /  逻辑与功率共地  ·' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-BX-06] Title 'ROBOT JOINT LAB     /   ' style mismatch: color=#164A66 sz=9 bold=True
+  WARN  [SCH-BX-06] Title '主板七页同名网相连，跨板只经排线    ·   ' style mismatch: color=#566B7C sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'A    三相集成功率桥' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '裸露焊盘用 29 表示，须与实选封装编号一致。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PGND、EP 和逻辑地同网，布局限制大电流回流' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'U、V 经第 03 页采样电阻后接电机，W 直接' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'DRV_3V3 仅给 U4 内部使用，禁止与 M' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'B    直流母线与输出' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '端子只接三根电机线，电机无直流电源端。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '反接保护见 07 页。D1 仅吸收瞬态，制动见 ' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C17、C45 并联共 200 µF，1 脚正。' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C    使能与故障' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'BR_EN = ARM AND PERMIT A' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-NF-02] Wire ee0e75e7593156b9 has bare NETLABEL 'PWM_U' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c2445117b00d566e has bare NETLABEL 'PWM_V' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 04ca0e6760cd5969 has bare NETLABEL 'PWM_W' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5e21e9371bf45693 has bare NETLABEL 'BR_EN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 05093f413b995568 has bare NETLABEL 'BR_EN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire dedaca67f1f15844 has bare NETLABEL 'BR_EN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 3014ae083e41504f has bare NETLABEL 'nSLEEP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 093fa3f404a058f6 has bare NETLABEL 'nRESET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f19b62bd7a6b594f has bare NETLABEL 'nFAULT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 83fc768377a75110 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 67bea3557fac502f has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 393f4db2470358fd has bare NETLABEL 'CPL' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 726da8dd43065318 has bare NETLABEL 'CPH' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5a61326e5ebd5c83 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 34e5430f10c25e77 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2df32e6263e55fc6 has bare NETLABEL 'VCP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6a1ac2d46510527f has bare NETLABEL 'DRV_3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5437bc1ad4295cf3 has bare NETLABEL 'PH_U' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8bcfaeaabc6250ff has bare NETLABEL 'PH_V' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c7abfa4eaa1d56f7 has bare NETLABEL 'MOTOR_W' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire e42936ba98d85535 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 79fc835e73775cf8 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5affa6596bb651fa has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 68959596f7885dfd has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 50c1ba6da8ad5a9e has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 27b2cc389ead5b11 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire dd5e325b6c375be7 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire fcc2101ab84b5bdc has bare NETLABEL 'CPL' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0ec414dd4c5b5b9e has bare NETLABEL 'CPH' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f8648166e751556a has bare NETLABEL 'VCP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 3d5d6ade3a91557b has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 806e1b41fcce5b82 has bare NETLABEL 'DRV_3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a9fa7bd7559a562d has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 85879fb451535e82 has bare NETLABEL 'VIN12' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8a50670476c55070 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4dfd079e2c025d1c has bare NETLABEL 'VIN12' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ccc4869eaa6558f4 has bare NETLABEL 'VIN_F' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0ac59a99bb9b5590 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b15237501de75df5 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 072f7471a4bb512e has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire bdc4b2a46cf95589 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 78ea25cb7ccc550e has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0afcf9fb4a1854bb has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 71e85fc2cbcd5359 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 73e93f1131f55949 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f2f4848bf7785e7b has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire bf9e3b1c43025f7b has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire aded78b05e05556b has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 7f9adc18f39854c3 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire e822f114c7485ee0 has bare NETLABEL 'MOTOR_U' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 67f49771b4035831 has bare NETLABEL 'MOTOR_V' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ae367088cb4957b9 has bare NETLABEL 'MOTOR_W' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 852119ed3d2f510a has bare NETLABEL 'ARM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire df82efe246b85692 has bare NETLABEL 'PERMIT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0a9687ad433c55e5 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 895ab73fb20151be has bare NETLABEL 'ARM_OK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d3ddc5cdb71b5981 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 986059b3270c5b33 has bare NETLABEL 'ARM_OK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1c41b152a6815877 has bare NETLABEL 'nFAULT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f5e5c849799d556d has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5400002396155b81 has bare NETLABEL 'BR_EN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b49845be62565019 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 062390952fc1594f has bare NETLABEL 'ARM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 36bb347844925324 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 39984e0f3d105971 has bare NETLABEL 'PERMIT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1cf8d9ac043259ab has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire fb1b8cec386e5faa has bare NETLABEL 'BR_EN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 20a4ef35e3135811 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 96811c4acd8d5e02 has bare NETLABEL 'nSLEEP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 41f208f0ad2353e0 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f3d53e848d58566b has bare NETLABEL 'nRESET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ac9b554ad1215930 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 930171f656c35f4b has bare NETLABEL 'nFAULT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8e8cb9a89d8f5a26 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b8e4a343ae895928 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 58037941003c5737 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d7ef42f38bd75c7e has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 828ea84529d453e3 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  ERROR [SCH-PL-01] 51 element/wire point(s) off 5-unit grid (e.g. [('C14', 220, -594), ('C16', 220, -706), ('F1', 635, -253)]) [SCH-AP-02]
+[FAIL] 03_Sense_SPI: 3 ERROR(s), 90 WARN(s)
+  WARN  [SCH-SH-04] Sheet name '03_Sense_SPI' does not match '<Seq>_<UPPER_SNAKE>'
+  ERROR [SCH-SH-01] Missing standard Drawing-Symbol_A4 frame at (0,0)
+  ERROR [SCH-BX-01] No module partition RECT boxes found on sheet
+  WARN  [SCH-BX-06] Title 'WK3510    /    03     电流' style mismatch: color=#164A66 sz=17 bold=True
+  WARN  [SCH-BX-06] Title 'R4    •    原理评审稿    /   ' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title '相内采样  /  正方向从桥流向电机  ·  I' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-BX-06] Title 'ROBOT JOINT LAB     /   ' style mismatch: color=#164A66 sz=9 bold=True
+  WARN  [SCH-BX-06] Title '主板七页同名网相连，跨板只经排线    ·   ' style mismatch: color=#566B7C sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'A    U 相电流  /  INA240A2' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '50 V/V × 0.050 Ω = 2.50 ' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '两根采样线分别从分流电阻焊盘内侧引出。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'B    V 相电流  /  INA240A2' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '50 V/V × 0.050 Ω = 2.50 ' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '两根采样线分别从分流电阻焊盘内侧引出。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C    直流母线取样' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'D    外部许可与关断反馈' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'E    板载磁编  /  SPI1' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'U9 朝向端盘中心磁铁，SPI 直接在板内布线。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'J6 许可为外部 3.3 V 高有效，开路下拉。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '需验证外部比较、锁存、急停和复位。' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '0.50 A 仅为仿真指令限值，不能替代硬件保护' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'VM_ADC = VM / 9.2，12 V 时' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '逻辑掉电时需评估 ADC 反灌和过压。' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '采样窗、滤波和零漂待实测。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-NF-02] Wire 6a017a4b040c5231 has bare NETLABEL 'PH_U' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b209be416ccb5c99 has bare NETLABEL 'MOTOR_U' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 418e7368d89f5564 has bare NETLABEL 'PH_U' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 23ec0654eb745b26 has bare NETLABEL 'MOTOR_U' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1328b051c7275da5 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9b5c3a3585715990 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d453ccd78c8a52ed has bare NETLABEL 'IU_RAW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ec023a84359d58db has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c0edbd74651d5c60 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire fbaa0f6eb07458b0 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire cbdb61642e545f71 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 67920994162d569d has bare NETLABEL 'IU_RAW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 057393e2c2fb5cf2 has bare NETLABEL 'IU_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ea4820637a4156b9 has bare NETLABEL 'IU_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2884fcaf359a5e19 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b9698828a3bf5e74 has bare NETLABEL 'PH_V' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a7a87dafd6285cf8 has bare NETLABEL 'MOTOR_V' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 36573263d7c95b3c has bare NETLABEL 'PH_V' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire af83037934d95b3c has bare NETLABEL 'MOTOR_V' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 681ec2a2a6f85d37 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 30cc56fe5f735b20 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire bbbc68baa6755eae has bare NETLABEL 'IV_RAW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire cbe03ca65ce9598a has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d0fa87b3c6ad5130 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire dd4daaae6ba4501e has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 34487ef3ee025df7 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire cf2efc64594857a8 has bare NETLABEL 'IV_RAW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1efac666bc6c5cb7 has bare NETLABEL 'IV_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f55f87514ba45d2b has bare NETLABEL 'IV_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9eb492ecf5435f3f has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 78ffea2de5285c84 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d70ac87045af5231 has bare NETLABEL 'VM_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5d2a79e79e385ce3 has bare NETLABEL 'VM_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ced4c64b012c56c2 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a59ebc2838da5853 has bare NETLABEL 'VM_ADC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a658aef821905ac1 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a9c888c576205590 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 69c81b8bd5335aeb has bare NETLABEL 'IU_MON' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 37f46cc28e915803 has bare NETLABEL 'IV_MON' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c0b3e079a9685a90 has bare NETLABEL 'PERMIT' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b820b8339df559c4 has bare NETLABEL 'IU_RAW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9f49b9cbce8352d1 has bare NETLABEL 'IU_MON' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c14744caa10e5204 has bare NETLABEL 'IV_RAW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire bd02868629785ac0 has bare NETLABEL 'IV_MON' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6b5e43fea9e355af has bare NETLABEL 'MAG_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0bd74ae4bd495270 has bare NETLABEL 'MAG_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 681db18e766654a0 has bare NETLABEL 'MAG_DO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b0498526c77c5564 has bare NETLABEL 'MAG_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2b26ead6c0f450c7 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 65c34bc503bf5975 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 84c9ef8a52225ade has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5a837dd93c4c5c61 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d1aef16b49ba5cc0 has bare NETLABEL 'ENC_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1a6822915fc55e10 has bare NETLABEL 'MAG_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 36afe406cc265a0a has bare NETLABEL 'ENC_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0d2f2352b4415444 has bare NETLABEL 'MAG_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1253c51b52ee5c36 has bare NETLABEL 'ENC_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ffc80dc0e7b75dc3 has bare NETLABEL 'MAG_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9d64dc5b241d50a4 has bare NETLABEL 'MAG_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 37ca22ef141a5ff1 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2731405634465ef9 has bare NETLABEL 'MAG_DO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire eb7f0672be065580 has bare NETLABEL 'ENC_MISO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8621ead4160d5523 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 671ed36b86ff5957 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ef68a136289955c7 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 157fc80cb2bc5197 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 75d4b4b713eb5f2b has bare NETLABEL 'MAG_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire bcae23f0934c5d2c has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  ERROR [SCH-PL-01] 50 element/wire point(s) off 5-unit grid (e.g. [('R13', 220, -166), ('C22', 220, -373), ('C24', 220, -487)]) [SCH-AP-02]
+[FAIL] 04_USB: 3 ERROR(s), 63 WARN(s)
+  ERROR [SCH-SH-01] Missing standard Drawing-Symbol_A4 frame at (0,0)
+  ERROR [SCH-BX-01] No module partition RECT boxes found on sheet
+  WARN  [SCH-BX-06] Title 'WK3510    /    04     原生' style mismatch: color=#164A66 sz=17 bold=True
+  WARN  [SCH-BX-06] Title 'R4    •    原理评审稿    /   ' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title 'USB 2.0 FS 设备  /  目标 USB' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-BX-06] Title 'ROBOT JOINT LAB     /   ' style mismatch: color=#164A66 sz=9 bold=True
+  WARN  [SCH-BX-06] Title '主板七页同名网相连，跨板只经排线    ·   ' style mismatch: color=#566B7C sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'A    Type-C 母座与方向识别' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'CC1、CC2 各自下拉，靠座合并同名 D+ 与' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'SBU 悬空，连接器外壳直接接 GND，接口无隔' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '壳体开窗预留插头外壳和弯折空间。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'B    数据线瞬态保护' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'ESD 器件紧靠接口，按贯通方向布线。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PA11 接 D−，PA12 接 D+。按叠层复' style mismatch: color=#374F65 sz=8.4 bold=False
+  WARN  [SCH-BX-06] Title '数据对下方保留连续参考地，避开三相开关节点。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C    MCU 端口变化' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'PB12 / PB13    FDCAN2 RX' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PB8 只用作 BOOT0，与收发器无连接。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PA3    VBUS 存在时为低电平。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PA13 / PA14    保留 SWD 调试' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'USB 需要固件枚举，硬件本身不会生成串口。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'SPI1 在主板，SPI3 通过 J8 到 J9' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'D    主机存在检测' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '由 Q1 将 VBUS 检测转换为 3.3 V ' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '固件仅在主机 VBUS 存在时使能 USB 上拉' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'USB 需独立核对 48 MHz 时钟与断连处理' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '第 03 页磁编 SPI1 上电偏置' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'USB 与数控电源共地，插电脑前核对接地。VBU' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-NF-02] Wire be284caebabd5b68 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8958fedeff7a5fc2 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 83d02b9d48cb5651 has bare NETLABEL 'VBUS_PC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f25207c24c775928 has bare NETLABEL 'VBUS_PC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d30add96feb4503c has bare NETLABEL 'CC1' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5c635654857f54f4 has bare NETLABEL 'CC2' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2e009bd2588a5723 has bare NETLABEL 'USB_DP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire bd47635d752558c1 has bare NETLABEL 'USB_DP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 73e368325d6a5e0d has bare NETLABEL 'USB_DM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 352a315e0fd852b7 has bare NETLABEL 'USB_DM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ef10bf11329d53d6 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5fc77db43db15731 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ae834ab22e685105 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 91a2e7ae96155787 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 77c0c080514d5672 has bare NETLABEL 'CC1' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 98b05c3799475236 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f4b46e4fee205904 has bare NETLABEL 'CC2' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 062003059d5d549c has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 32e3eb0dcef45a32 has bare NETLABEL 'VBUS_PC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 067fd0e8fd9d523e has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9b272cde8a575116 has bare NETLABEL 'USB_DP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0290a1a271075566 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 48d4ed4c6b375869 has bare NETLABEL 'USB_DM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4725c603411750e6 has bare NETLABEL 'USB_DP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 18acb8b4b1af5498 has bare NETLABEL 'VBUS_PC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a32d0ace0f295171 has bare NETLABEL 'USB_DM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire aa752701edfb5937 has bare NETLABEL 'USB_GATE' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 3c764363460d52eb has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire de58b0ce612f5772 has bare NETLABEL 'nUSB_VBUS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 20840ac95e2259ba has bare NETLABEL 'VBUS_PC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 37faf7c4dd3c54d5 has bare NETLABEL 'USB_GATE' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c556c8c2a8545c41 has bare NETLABEL 'USB_GATE' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6153e0888c2a5973 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 13e06034fa9c5f25 has bare NETLABEL 'nUSB_VBUS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1536d83594185470 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 091c4537e7965245 has bare NETLABEL 'MAG_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 75c03b6da8255c07 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  ERROR [SCH-PL-01] 25 element/wire point(s) off 5-unit grid (e.g. [('R29', 225, -407), ('R30', 225, -469), ('C30', 225, -531)]) [SCH-AP-02]
+[FAIL] 05_Output_FPC: 3 ERROR(s), 42 WARN(s)
+  WARN  [SCH-SH-04] Sheet name '05_Output_FPC' does not match '<Seq>_<UPPER_SNAKE>'
+  ERROR [SCH-SH-01] Missing standard Drawing-Symbol_A4 frame at (0,0)
+  ERROR [SCH-BX-01] No module partition RECT boxes found on sheet
+  WARN  [SCH-BX-06] Title 'WK3510    /    05     输出' style mismatch: color=#164A66 sz=17 bold=True
+  WARN  [SCH-BX-06] Title 'R4    •    原理评审稿    /   ' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title 'SPI3  ·  10P 直通同面 FPC，J8' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-BX-06] Title 'ROBOT JOINT LAB     /   ' style mismatch: color=#164A66 sz=9 bold=True
+  WARN  [SCH-BX-06] Title '主板七页同名网相连，跨板只经排线    ·   ' style mismatch: color=#566B7C sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'A    MCU 端串阻' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'PB3 → CLK     PB5 → MOSI' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'PB4 ← MISO，返回线的源端电阻在读头板。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'B    FPC 10P   /   0.50 ' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '焊脚 11、12 为固定片，电气悬空。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '仅输出逻辑电源，严禁接入外部电源。' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C    信号与装配' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '1、10 供电     2、4、7、9 回流' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '3 时钟     5 片选     6 返回  ' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'J8.1 接 J9.10，依序反排，断电逐针核对' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '避开 UVW 和桥臂，不穿过任何旋转件。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '后盖和前壳各留锁扣与压线空间。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'R34 ～ R36 靠 U1，C33 靠 J8。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'SPI3 先用模式 0，16 位，低速验证。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '调试只开 SWD，不能复用 PB3 输出 SWO' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'U9 保持轴心换相反馈。U11 仅测输出端单圈机' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-NF-02] Wire 087d5c1950705b44 has bare NETLABEL 'O_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 7cc06608ee3f56b7 has bare NETLABEL 'F_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire be37dc0fe3b95a83 has bare NETLABEL 'O_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d7bea560daa45542 has bare NETLABEL 'F_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5997c83b3f9454b6 has bare NETLABEL 'O_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 14472adb19ab55af has bare NETLABEL 'F_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ad9bda9be24459a1 has bare NETLABEL 'O_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ecdb404965a45fee has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 76ff691228945c07 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f60e586a216b557d has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b1c33e3a38af5d0c has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6f41496dc3c851f2 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4183bb707c285912 has bare NETLABEL 'F_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 47da6d97aff4520d has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6b795af01fc55ef2 has bare NETLABEL 'F_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a47cccb7dd9e5a7a has bare NETLABEL 'O_MISO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d3bd5e61e5c45560 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f36d3e3cd53c5378 has bare NETLABEL 'F_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire aa0d70dfd443511e has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 70d63f805c175496 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  ERROR [SCH-PL-01] 15 element/wire point(s) off 5-unit grid (e.g. [('R34', 211, -175), ('R35', 211, -240), ('R36', 211, -305)]) [SCH-AP-02]
+[FAIL] 06_Buttons_CAN: 3 ERROR(s), 49 WARN(s)
+  WARN  [SCH-SH-04] Sheet name '06_Buttons_CAN' does not match '<Seq>_<UPPER_SNAKE>'
+  ERROR [SCH-SH-01] Missing standard Drawing-Symbol_A4 frame at (0,0)
+  ERROR [SCH-BX-01] No module partition RECT boxes found on sheet
+  WARN  [SCH-BX-06] Title 'WK3510    /    06     复位' style mismatch: color=#164A66 sz=17 bold=True
+  WARN  [SCH-BX-06] Title 'R4    •    原理评审稿    /   ' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title '两只卧贴 SH 3P 座，1 为 CAN_H，2' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-BX-06] Title 'ROBOT JOINT LAB     /   ' style mismatch: color=#164A66 sz=9 bold=True
+  WARN  [SCH-BX-06] Title '主板七页同名网相连，跨板只经排线    ·   ' style mismatch: color=#566B7C sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'A    复位与启动' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'C11 已在第 01 页接 NRST，只保留一只' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'D    PB8 启动电平' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '首烧使用 SWD。取消 BOOT 键，保留 SW' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'R2 仅将 BOOT0 拉低。PB7、PB9 均' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '复位时核对 PB8 与启动选项字节。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'BOOT 配置由启动硬件采样，正常收发不改启动区' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'B    一个 FDCAN2 节点  /  两个' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '收发器 U3 与 MCU 均见第 01 页。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '接收      U3.4   RXD     →' style mismatch: color=#10665C sz=10 bold=True
+  WARN  [SCH-BX-06] Title '发送      U1.27 PB13    → ' style mismatch: color=#10665C sz=10 bold=True
+  WARN  [SCH-BX-06] Title 'R3 将 TXD 弱上拉。BOOT0 有独立下拉' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '干线      H2.1    ──────  ' style mismatch: color=#10665C sz=10 bold=True
+  WARN  [SCH-BX-06] Title 'H2.2    ──────    CAN_L ' style mismatch: color=#10665C sz=10 bold=True
+  WARN  [SCH-BX-06] Title 'U3.7 接 CAN_H，U3.6 接 CAN_' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '终端      CAN_H    ─    SW' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title '只在总线两端接入终端。中间节点将 SW3 拨至 ' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'H2 和 H3 等价。两座并排放置，U3 到主线' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C    指示灯' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '绿灯显示 3V3 存在，红灯低有效。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '两种 LED 焊盘极性相反，按 A / K 对照' style mismatch: color=#A64229 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'R43、R44 避开读头板 R37、R38。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'H1 不带 NRST，保留 C11 的复位信号焊' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-NF-02] Wire 268845e84ee25ad4 has bare NETLABEL 'NRST' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4d8ff49b9d9f5443 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 632c8a84acb75c3b has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire fe751677a13c53f1 has bare NETLABEL 'NRST' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8738a73a79ea57cd has bare NETLABEL 'BOOT0' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 7be8d07bec4c5b23 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 63db4adc6bad5734 has bare NETLABEL 'CAN_H' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d08344bec58f5184 has bare NETLABEL 'CAN_L' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b1daad26d4155c9e has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b3396030bd125d30 has bare NETLABEL 'CAN_H' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 99178661e7425945 has bare NETLABEL 'CAN_L' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a249bc9b60eb5634 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5487e1ebdbe054d2 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 525f355fc62154ce has bare NETLABEL 'LED_PWR' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 861f14d27d57558f has bare NETLABEL 'LED_PWR' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9c19d55935cf56dd has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 968a90f1e4d95350 has bare NETLABEL '3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2514bb9ef10c5aa4 has bare NETLABEL 'LED_APP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 6edb848a20a158c8 has bare NETLABEL 'LED_APP' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1da14a75b0795998 has bare NETLABEL 'LED_N' (prefer NetPort/Power/Ground symbol)
+  ERROR [SCH-PL-01] 26 element/wire point(s) off 5-unit grid (e.g. [('SW2', 222, -169), ('R26', 222, -227), ('R2', 222, -422)]) [SCH-AP-02]
+[FAIL] 07_Power: 3 ERROR(s), 94 WARN(s)
+  WARN  [SCH-SH-04] Sheet name '07_Power' does not match '<Seq>_<UPPER_SNAKE>'
+  ERROR [SCH-SH-01] Missing standard Drawing-Symbol_A4 frame at (0,0)
+  ERROR [SCH-BX-01] No module partition RECT boxes found on sheet
+  WARN  [SCH-BX-06] Title 'WK3510    /    07     12' style mismatch: color=#164A66 sz=17 bold=True
+  WARN  [SCH-BX-06] Title 'R4    •    原理评审稿    /   ' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title 'J4 → F1 → VIN_F → U12 → ' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-BX-06] Title 'ROBOT JOINT LAB     /   ' style mismatch: color=#164A66 sz=9 bold=True
+  WARN  [SCH-BX-06] Title '主板七页同名网相连，跨板只经排线    ·   ' style mismatch: color=#566B7C sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'A    输入保护  /  调节电阻参考 EF_' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'SHDN 使用内部上拉。锁存故障后断开输入再排查' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '8、17 接 EF_RTN 局部铜岛，严禁接 G' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title '9 脚接 GND。R48 设输入限流，不能代替相' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '输入 TVS 用双向，VM 端 D1 为单向。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '欠压上升约 10.23 V，过压上升约 14.3' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'B    VM 降至 5 V  /  同步降压' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'EN 按手册允许悬空，VM 有效即启动。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C37、C38 紧靠 VIN 和 GND，C39' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'SW 铜面尽量小，FB5 取输出电容正端，避开电' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'BUCK5 仅供逻辑。待核电容实际容量与开关纹波' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C    逻辑电源自动选路' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'PR1 典型切换点 4.24 V。C1 靠 U2' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'VIN2 取 J7 原始 VBUS，C43 靠 ' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'VIN1 取降压输出，MODE 直接接 VIN1' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'USB 单插时须保持 ARM、nRESET、nS' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'USB 和台架不隔离。先核对地电位与电流预算。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'J10 直接连 VM，默认不装，绝不可接电源。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '预留外接制动吸收，未实现持续制动。' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title '仅供 12 V 限流台架设计评审。严禁电池直连。' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-NF-02] Wire 26f7cedb5d7b5d54 has bare NETLABEL 'VIN_F' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 595d350ef5e556e3 has bare NETLABEL 'VIN_F' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ae0a42f76c255a00 has bare NETLABEL 'UV_SET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5fb2ab3dd0305f69 has bare NETLABEL 'OV_SET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a37567bcfc3f5954 has bare NETLABEL 'EF_MODE' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 23f2a1cc0f74573f has bare NETLABEL 'EF_RTN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ff51c510264d5afa has bare NETLABEL 'EF_RTN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5644d197bb335496 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 435ca3a2683f5cb9 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 78b17c8ca49958a5 has bare NETLABEL 'EF_SS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f912dc04a5745a1a has bare NETLABEL 'EF_LIM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 63c3adbf52025b41 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0616bac482f65dd0 has bare NETLABEL 'VIN_F' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8b03c5b25fca576e has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 98ac8c3687aa5827 has bare NETLABEL 'VIN_F' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 48fb5bd149f85220 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5b851d76b2445c4b has bare NETLABEL 'VIN_F' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9723648255f35961 has bare NETLABEL 'UV_SET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d6bd3fc5599955a9 has bare NETLABEL 'UV_SET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c9d4a60b858b5183 has bare NETLABEL 'OV_SET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c1efeb36c2d253ec has bare NETLABEL 'OV_SET' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1dde1888ee6b52a0 has bare NETLABEL 'EF_RTN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9ad26168dcd3510f has bare NETLABEL 'EF_LIM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 76d1fa21cd9b5ece has bare NETLABEL 'EF_RTN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire dc9dede83c2e5cbc has bare NETLABEL 'EF_MODE' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 26077df16f375017 has bare NETLABEL 'EF_RTN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 22ba0c83bf995565 has bare NETLABEL 'EF_SS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ebf91a3322f856db has bare NETLABEL 'EF_RTN' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ac17a6586ec150d3 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a2aa416770655cf2 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4001ed0637305d85 has bare NETLABEL 'BST' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 804606c589875455 has bare NETLABEL 'BUCK_SW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 396bbee9dda05f28 has bare NETLABEL 'FB5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 602042b69c6d5699 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 3e921bf1d3d1575d has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 353a8e29d3b05daa has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5fbe3025cb565f12 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 625c3855385f5fab has bare NETLABEL 'BST' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d4fb3951a41952c2 has bare NETLABEL 'BUCK_SW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire daa5a9d39c525cc6 has bare NETLABEL 'BUCK_SW' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d7326dc8f3ec5244 has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire ac2933ac3daf5da5 has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d1ce9137577153ba has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire fe000d0668c0518a has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2a3d707593865071 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 50157b1cb70452b2 has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f124d8ca13f75f2d has bare NETLABEL 'FB5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire fb120c4d8ec953a1 has bare NETLABEL 'FB5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire dea7263caa4159e6 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 70cc21a3cdf658b0 has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire a11c93d5caa55dc3 has bare NETLABEL 'FB5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 11fe0efb9a6f5272 has bare NETLABEL 'VM' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b35a12567d0f54a0 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 2e982d7e5dbf5d71 has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire e03f4aaadb945fe9 has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire b5a43ce3fe1a5834 has bare NETLABEL 'PRI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire dceb7a87487f5a2a has bare NETLABEL 'VBUS_PC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 7f3ec49e033a59a9 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4bb3bbde1bd95941 has bare NETLABEL '5V_SYS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9ea5cf7bcf2858e4 has bare NETLABEL '5V_SYS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire dbf2f5bf3f875f63 has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire f91c7af1a18b56c1 has bare NETLABEL 'PRI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1c651eb27d3c50a1 has bare NETLABEL 'PRI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5bf07333cee85592 has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 271244d202d259f2 has bare NETLABEL 'VBUS_PC' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5b5c405975cd5c1c has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 81bbe30a578750ff has bare NETLABEL 'BUCK5' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0c3a66bc252b57ea has bare NETLABEL 'GND' (prefer NetPort/Power/Ground symbol)
+  ERROR [SCH-PL-01] 93 element/wire point(s) off 5-unit grid (e.g. [('U12', 244, -177), ('D2', 242, -405), ('C35', 242, -463)]) [SCH-AP-02]
+[FAIL] 01_Output_Encoder: 3 ERROR(s), 46 WARN(s)
+  WARN  [SCH-SH-04] Sheet name '01_Output_Encoder' does not match '<Seq>_<UPPER_SNAKE>'
+  ERROR [SCH-SH-01] Missing standard Drawing-Symbol_A4 frame at (0,0)
+  ERROR [SCH-BX-01] No module partition RECT boxes found on sheet
+  WARN  [SCH-BX-06] Title 'WK3510    /    01     输出' style mismatch: color=#164A66 sz=17 bold=True
+  WARN  [SCH-BX-06] Title 'R4    •    原理评审稿    /   ' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title '输出法兰安装单对极径向对穿充磁环，芯片位于磁环外' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-BX-06] Title 'ROBOT JOINT LAB     /   ' style mismatch: color=#164A66 sz=9 bold=True
+  WARN  [SCH-BX-06] Title '主板七页同名网相连，跨板只经排线    ·   ' style mismatch: color=#566B7C sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'A    侧装磁编  /  SPI3' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '测试脚 10 接地，14 悬空，裸焊盘 17 接' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '默认不使用 ABZ、SSI、PWM 和磁场告警脚' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '磁场强弱通过寄存器读取，需校准阈值。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'B    电源与端接' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title 'C31、C32 靠 13 脚，R37 靠 7 脚' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title 'C    FPC 翻盖座  /  通往 J8' style mismatch: color=#087967 sz=12 bold=True
+  WARN  [SCH-BX-06] Title '固定片悬空，板内 S_GND 由排线回主板。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '夹紧在固定外壳上，禁止随输出法兰旋转。' style mismatch: color=#374F65 sz=9 bold=False
+  WARN  [SCH-BX-06] Title '装配先检验整圈角度单调性与磁场余量，再做 BCT' style mismatch: color=#A64229 sz=10 bold=True
+  WARN  [SCH-BX-06] Title 'J9 的 3、5、6、8 依次为 MOSI、MI' style mismatch: color=#374F65 sz=10 bold=False
+  WARN  [SCH-NF-02] Wire f77ab30469c65d7a has bare NETLABEL 'S_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 277c5d4ccc5154f1 has bare NETLABEL 'S_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d46182fd85735b10 has bare NETLABEL 'S_DO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 62b27e390f1a5007 has bare NETLABEL 'S_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire dd305a5b530b5dcf has bare NETLABEL 'S_3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 0a9f7ac5955b5661 has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 412ad3549d415268 has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 717df4c08610511c has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5d38a854d73758de has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire d46a6768464f5777 has bare NETLABEL 'S_3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire af700fa8750a5087 has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 746dcc122eec5d3b has bare NETLABEL 'S_3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 409da54d7a9151f6 has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire bab04406ae955b0e has bare NETLABEL 'S_DO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 257eb0fa097e53e9 has bare NETLABEL 'S_MISO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 1474c03c4b9a53f3 has bare NETLABEL 'S_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 27bebe9b4b8d5310 has bare NETLABEL 'S_3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 062ce2615eb9500f has bare NETLABEL 'S_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 8d5319ee30e653cd has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 699929866335533c has bare NETLABEL 'S_3V3' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 127d74aa34d45b85 has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 34b13a51ffa95a50 has bare NETLABEL 'S_MOSI' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 9c0f560957285e1d has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire c28b10b48ccb54fd has bare NETLABEL 'S_MISO' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 276baa6e544856f3 has bare NETLABEL 'S_CS' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 4cf49ff69ae751f3 has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 5e14e65859aa5266 has bare NETLABEL 'S_CLK' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 60a6146cc4fd5ca9 has bare NETLABEL 'S_GND' (prefer NetPort/Power/Ground symbol)
+  WARN  [SCH-NF-02] Wire 734f579b7d085ffc has bare NETLABEL 'S_3V3' (prefer NetPort/Power/Ground symbol)
+  ERROR [SCH-PL-01] 22 element/wire point(s) off 5-unit grid (e.g. [('U11', 220, -174), ('C32', 610, -234), ('R37', 610, -293)]) [SCH-AP-02]
+------------------------------------------------------------
+SUMMARY: 8 sheet(s) checked | 24 ERROR(s), 594 WARN(s)

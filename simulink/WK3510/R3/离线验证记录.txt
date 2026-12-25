@@ -1,0 +1,14 @@
+STM32Cube_FW_G4_V1.6.3
+   144
+
+D:\robot-joint-lab\simulink\WK3510\R3\WK3510_R3.ioc
+STM32G431CBT6
+   144
+
+D:\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.0
+1.6.0
++30 rpm, step +0.120 deg, peak residual vs injected 0.017329 deg, limit 0.023804 deg
+-30 rpm, step -0.120 deg, peak residual vs injected 0.017461 deg, limit 0.023804 deg
++30 rpm, step +0.000 deg, peak residual vs injected 0.016479 deg, limit 0.023804 deg
++0 rpm, step +0.000 deg, peak residual vs injected 0.000000 deg, limit 0.023804 deg
+Offline R3 feedback PASS. No CubeMX code generation, no probe, no measured data.
