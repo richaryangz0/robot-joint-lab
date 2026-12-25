@@ -156,4 +156,47 @@ footer { padding:22px 0 28px; font-size:12px; color:var(--sub); gap:10px; flex-w
   .currents { font-size:12px }
   .arm-paper { padding:4px }
 }
+.rotor-paper { padding:8px; align-content:center; row-gap:14px }
+#rotor-dials { width:100%; max-height:282px }
+.rotor-key,.log-head { display:flex; align-items:center; gap:18px; flex-wrap:wrap }
+.rotor-key { justify-content:center; font-size:13px; color:var(--sub) }
+.rotor-key span::before { content:""; display:inline-block; width:18px; border-top:3px solid var(--a); margin:0 6px 4px 0 }
+.rotor-key span:nth-child(2)::before { border-color:var(--teal) }
+.rotor-key span:last-child::before { border-top:2px dashed var(--sub) }
+#torque .stats div:first-child strong { color:var(--ink) }
+#torque .stats #torque-value { color:var(--teal) }
+.torque-inputs .controls { padding-top:14px }
+.torque-inputs .photo-select { margin-bottom:18px }
+.torque-inputs .marks { margin-bottom:16px }
+.torque-inputs .currents { margin-top:22px; padding:18px 0 0; border-top:1px solid var(--line) }
+#take-point::before { content:"+" }
+#reading-status { color:var(--sub); font-size:14px }
+.log-head { justify-content:space-between }
+.log-head button+button { margin-left:20px }
+.reset:disabled { color:#768588; cursor:default }
+#records { overflow-x:auto; margin-top:10px }
+#records table { border-collapse:collapse; width:100%; white-space:nowrap; font-variant-numeric:tabular-nums }
+#records caption { text-align:left; font-size:13px; color:var(--sub); padding-bottom:6px }
+#records th,#records td { padding:8px 12px; text-align:right; border-bottom:1px solid var(--line) }
+#records th { font-size:14px; background:var(--bg) }
+#records td:first-child,#records th:first-child { text-align:left }
+#records td:nth-child(3) { color:var(--teal); font-weight:600 }
+#records caption span { display:none }
+@media(max-width:700px) {
+  #records caption { white-space:normal; max-width:calc(100vw - 68px) }
+  #records caption span { display:inline }
+  #records th,#records td { padding:7px 5px; font-size:13px }
+}
+@media(max-width:870px) {
+  #torque .stats strong { font-size:17px }
+  #torque .stats small { font-size:12px }
+}
+@media(max-width:480px) {
+  nav { font-size:13px; gap:4px }
+  .rotor-key { font-size:12px; gap:10px }
+  .rotor-key span::before { width:12px; margin-right:4px }
+  .torque-inputs .marks button { padding-inline:3px }
+  .log-head { gap:6px }
+  .lab-book { padding-inline:12px }
+}
 @media(prefers-reduced-motion:reduce) { * { scroll-behavior:auto } }

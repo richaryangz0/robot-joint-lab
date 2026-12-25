@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无框电机初选 · 关节实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f5;color:#17313b;font:15px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1000px;margin:auto;padding:32px 20px 52px}p,h1,h2{margin:0}h1{font-size:clamp(24px,4vw,34px);line-height:1.4;margin:8px 0}h2{font-size:18px;margin-bottom:10px}
+a,header,output,strong{color:#006e67}header,output{font-weight:650}p,small{color:#526b75}small{font-size:13px}
+section{background:white;border:1px solid #d7e3e2;border-radius:16px;padding:22px 24px;margin-top:18px;min-width:0}
+button,select{font:inherit;color:#006e67;background:#f5faf9;border:1px solid #b5d2d0;border-radius:8px;cursor:pointer;padding:6px 13px}
+button:hover{background:#dcefea}label,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+label{font-weight:600}label+label{margin-top:16px}input{width:100%;accent-color:#00736a;cursor:pointer}
+.layout{display:grid;grid-template-columns:2fr 3fr;gap:16px}output,b{font:600 21px Consolas,monospace}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:15px 0}.cols div{display:grid;gap:1px}
+#result{background:#e6f4ef;border-left:4px solid #057a6b;padding:11px 14px;color:#075a51}
+#result.warn{background:#fff2e7;color:#923e16;border-color:#c05120}.scroll{overflow:auto}
+table{white-space:nowrap;border-collapse:collapse;text-align:right;width:100%;margin-bottom:10px;font-variant-numeric:tabular-nums}
+td,th{padding:9px 11px;border-bottom:1px solid #e2e9e9}th{color:#48646c;font-size:14px}
+td:first-child,th:first-child{text-align:left}tr.active{background:#eaf6f4}td button{font-size:14px;font-weight:bold}
+blockquote{border-left:3px solid #97bfba;margin:12px 0;padding:4px 15px;background:#f7faf9;white-space:pre-line}
+footer{margin-top:20px;font-size:13px;color:#526b75}a{text-underline-offset:3px}
+@media(max-width:720px){.layout{grid-template-columns:1fr;gap:0}main{padding:18px 12px}section{padding:16px}b{font-size:17px}.cols{gap:10px}}
+</style>
+<main>
+<header>关节实验室　/　设计计算　·　无框外转子</header>
+<h1>减速器匹配哪一款电机？</h1>
+<p>目标为输出轴 1 N·m、30 rpm 同时维持 60 秒。先用目录额定值筛选，再向厂家核实真实工作点。</p>
+<div class="layout">
+<section>
+<div class="row"><h2>选择方案</h2><button id="reset">复位</button></div>
+<label>电机型号<select id="model"><option>WK3510</option><option>WK3506</option><option>WK3510CH</option></select></label>
+<label>减速比 <output id="n"></output><input type="range" id="ratio" min="5" max="50" value="12" step="1" aria-label="减速比"></label>
+<label>假设传动效率 <output id="eff"></output><input type="range" id="eta" min="50" max="95" step="1" value="80" aria-label="传动效率"></label>
+<small>先把效率从 80% 调到 75%，看看结论怎样变化。数值均为假设，未测传动效率。</small>
+</section>
+<section>
+<h2 id="title">电机轴需要达到的工作点</h2>
+<div class="cols">
+<div>所需转速<b id="rpm"></b><small id="ratedSpeed"></small></div>
+<div>所需转矩<b id="torque"></b><small id="ratedTorque"></small></div>
+<div>所需轴功率<b id="power"></b></div>
+<div>折算额定转矩至输出端<b id="capacity"></b></div>
+</div>
+<p id="result" aria-live="polite"></p>
+<p id="budget" style="margin-top:10px"></p>
+</section>
+</div>
+<section>
+<h2>这三款都是 12 V，绕组和转子版本要分清</h2>
+<div class="scroll"><table><thead><tr><th>点型号试配</th><th>额定转速</th><th>额定转矩</th><th>目录电流</th><th>极对数</th><th>满足两项的整数减速比¹</th></tr></thead><tbody id="options"></tbody></table></div>
+<p>¹ 简筛条件为所需转矩和转速均不高于各自额定值。仅列出整数比，实际齿数、结构和效率还会限制选择。表中无解时仍可向厂家询问其他工作点的转矩曲线。</p>
+<p>电机轴转速 = 30 × 减速比。电机轴转矩 = 1 ÷（减速比 × 传动效率）。折算转矩只反映传动关系，在转速超限时不能当作可用输出。</p>
+</section>
+<section>
+<h2>准备好这段话，再询价</h2>
+<blockquote id="quote"></blockquote>
+<p>优先核对电流定义。0.5 A 直流电源限流和 0.5 A 绕组相电流峰值是两个独立的初期假设。未核实前，不能把目录电流当成其中任何一项。若按 0.5 A 相峰值筛选，<span id="kt"></span></p>
+<p style="margin-top:10px">精度另行验收。减速器换向误差、安装偏心、轴承和控制误差都会影响空载双向 20 次的 0.20° 总跨度。保留输出端独立测量位置。</p>
+</section>
+<footer>数据来自<a href="https://www.worldrobotconference.com/profile/robot/download/2025/07/23/20250723171358000848_20250723171358A002.pdf#page=4">江西伺泰威产品手册 · PDF 第 4 页</a>。页面离线计算，点击资料链接才需联网。无硬件连接，未验证压降、温升、可加工性或成本。</footer>
+</main>
+<script>
+'use strict';
+const products=[
+ {name:'WK3510',rpm:363,T:0.11,A:0.53,N:12},
+ {name:'WK3506',rpm:467,T:0.09,A:1.10,N:15},
+ {name:'WK3510CH',rpm:363,T:0.06,A:0.53,N:12}
+];
+const el=id=>document.getElementById(id);
+const show=(id,val)=>{el(id).textContent=val};
+function render(){
+ const i=el('model').selectedIndex, motor=products[i];
+ const n=el('ratio').valueAsNumber, e=el('eta').valueAsNumber/100;
+ const speed=30*n, torque=1/(n*e), power=Math.PI/e;
+ show('n',n+'∶1');show('eff',el('eta').value+'%');
+ show('title',motor.name+'　/　所需工作点');
+ show('rpm',speed+' rpm');show('torque',torque.toFixed(4)+' N·m');
+ show('ratedSpeed','目录额定 '+motor.rpm+' rpm');show('ratedTorque','目录额定 '+motor.T.toFixed(2)+' N·m');
+ show('power',power.toFixed(2)+' W');show('capacity',(motor.T*n*e).toFixed(3)+' N·m');
+ const misses=[];
+ if(speed>motor.rpm)misses.push('转速');
+ if(torque>motor.T+1e-12)misses.push('转矩');
+ el('result').className=misses.length?'warn':'';
+ show('result',misses.length?'所需'+misses.join('和')+'超出目录额定值。先查厂家曲线。':'两项落在目录额定值内。仍需核实 60 秒带载能力和电流。');
+ show('budget','若整机输入限于 6 W，直流输入到电机轴的效率至少需要 '+(power/6*100).toFixed(2)+'%。'+(power>6?' 此时即使没有电气损耗也无法满足。':''));
+ show('kt','忽略额外阻力，按相峰值定义的电机转矩常数至少需要 '+(torque/0.5).toFixed(4)+' N·m/A。');
+ show('quote','你好，想购买一套 '+motor.name+' 无框电机的配对定子和转子，不带驱动。12 V 母线下，能否在 '+speed+' rpm 同时输出 '+torque.toFixed(5)+' N·m 并持续 60 秒？请提供对应工况的直流输入电流、相电流峰值及温升测试条件。\n请确认目录额定电流和转矩常数各按母线电流、相电流峰值还是相有效值定义，并提供接法、线间电阻电感、反电动势定义、转矩转速曲线、带公差的安装图、推荐气隙、STEP 文件及一套含运费报价。');
+ products.forEach((m,j)=>{
+  const row=el('options').rows[j];row.className=i===j?'active':'';
+  const lo=Math.ceil(1/(e*m.T)-1e-10),hi=Math.floor(m.rpm/30);
+  row.cells[5].textContent=lo>hi?'无':(lo===hi?lo:lo+'～'+hi)+'∶1';
+ });
+}
+products.forEach((m,i)=>{
+ const row=el('options').insertRow(), b=document.createElement('button');
+ b.textContent=m.name;
+ b.onclick=()=>{el('model').selectedIndex=i;el('ratio').value=m.N;render()};
+ row.insertCell().appendChild(b);
+ for(const v of [m.rpm+' rpm',m.T.toFixed(2)+' N·m',m.A.toFixed(2)+' A',11,''])row.insertCell().textContent=v;
+});
+el('model').onchange=()=>{el('ratio').value=products[el('model').selectedIndex].N;render()};
+el('reset').onclick=()=>{el('model').selectedIndex=0;el('ratio').value=12;el('eta').value=80;render()};
+el('ratio').oninput=el('eta').oninput=render;
+render();
+</script>
+</html>
