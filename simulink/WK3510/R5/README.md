@@ -1,5 +1,7 @@
 # WK3510 R5 软件在环
 
+[关节与电路总览](../../../README.md)　·　[下载 SOLIDWORKS 总装](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-SolidWorks.zip)　·　[下载嘉立创 PCB](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-PCB.zip)
+
 用 Windows MATLAB R2025b 切换至本目录，配置 C 编译器后执行 [build_mex.m](build_mex.m) 生成本机 MEX，再打开 [WK3510_R5_Guard.slx](WK3510_R5_Guard.slx) 运行并双击 Scope。已有运行结果见[波形图](R5_trace.png) 和 [221 点记录](R5_trace.csv)。
 
 ![保护模块软件在环验证](R5_trace.png)

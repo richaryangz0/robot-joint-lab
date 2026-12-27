@@ -1,5 +1,7 @@
 # WK3510 磁片版 · Simulink 测功台 v1
 
+[关节与电路总览](../../README.md)　·　[下载 SOLIDWORKS 总装](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-SolidWorks.zip)　·　[下载嘉立创 PCB](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-PCB.zip)
+
 双击 [WK3510_Bench.slx](WK3510_Bench.slx) 即可运行。Windows MATLAB R2025b 与 Simulink，默认运行无需命令、无需先运行脚本，也不依赖 Motor Control Blockset、Simscape 或 Ubuntu。原 JointBench 示例保持不变。
 
 先看 [仿真结果与读图](WK3510_仿真结果与读图.pdf)。商家数据来自项目本地的 [WK3510 系列参数原图](../../电机资料/WK3510/03_参数与核对/WK3510系列_商家参数.jpg)。本目录只涉及仿真，未连接硬件或修改装配体。
