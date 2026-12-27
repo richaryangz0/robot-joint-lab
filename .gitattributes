@@ -1,0 +1,9 @@
+# CAD and EDA files are loaded and independently verified as original byte streams.
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.epcb2 -text
+*.eprj3 -text
+*.esch2 -text
+*.ecfg -text
+*.png binary
