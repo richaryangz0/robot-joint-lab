@@ -2,8 +2,8 @@
 *.SLDPRT binary
 *.SLDASM binary
 *.SLDDRW binary
-*.epcb2 -text
-*.eprj3 -text
-*.esch2 -text
-*.ecfg -text
+*.epcb2 -text whitespace=cr-at-eol
+*.eprj3 -text whitespace=cr-at-eol
+*.esch2 -text whitespace=cr-at-eol
+*.ecfg -text whitespace=cr-at-eol
 *.png binary
