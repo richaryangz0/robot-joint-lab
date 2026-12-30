@@ -1,0 +1,407 @@
+{
+  "version": "4.1.126.e878aa07",
+  "mainSourceSHA256": "9feb1cacddd22df225f2d784466120fc880d5d52380e13ace10c7d068f4bd2cf",
+  "driveSourceSHA256": "6b42209292b2e884854470485e87fca29ac4e15ffebbb3b377687edb45fccf4a",
+  "passes": [
+    {
+      "sequence": "先开主板，保存后切至原理图并保存",
+      "firstPins": [
+        [
+          "1",
+          "W"
+        ],
+        [
+          "2",
+          "V"
+        ],
+        [
+          "3",
+          "U"
+        ],
+        [
+          "4",
+          "TAB1"
+        ],
+        [
+          "5",
+          "TAB2"
+        ]
+      ],
+      "returnPins": [
+        [
+          "1",
+          "W"
+        ],
+        [
+          "2",
+          "V"
+        ],
+        [
+          "3",
+          "U"
+        ],
+        [
+          "4",
+          "TAB1"
+        ],
+        [
+          "5",
+          "TAB2"
+        ]
+      ],
+      "schematicSaved": true,
+      "schematicNets": [
+        "MOTOR_W",
+        "MOTOR_V",
+        "MOTOR_U"
+      ],
+      "main": {
+        "n": 135,
+        "segments": 1208,
+        "vias": 200,
+        "pads": [
+          [
+            "1",
+            "MOTOR_W"
+          ],
+          [
+            "2",
+            "MOTOR_V"
+          ],
+          [
+            "3",
+            "MOTOR_U"
+          ],
+          [
+            "4",
+            ""
+          ],
+          [
+            "5",
+            ""
+          ]
+        ],
+        "drc": true,
+        "rat": {
+          "count": 0,
+          "returned": 0,
+          "more": false
+        },
+        "saved": true
+      },
+      "output": {
+        "n": 7,
+        "segments": 81,
+        "vias": 11,
+        "pads": [],
+        "drc": true,
+        "rat": {
+          "count": 0,
+          "returned": 0,
+          "more": false
+        },
+        "saved": null
+      }
+    },
+    {
+      "sequence": "先开原理图并保存，再开主板并保存",
+      "firstPins": [
+        [
+          "1",
+          "W"
+        ],
+        [
+          "2",
+          "V"
+        ],
+        [
+          "3",
+          "U"
+        ],
+        [
+          "4",
+          "TAB1"
+        ],
+        [
+          "5",
+          "TAB2"
+        ]
+      ],
+      "returnPins": [
+        [
+          "1",
+          "W"
+        ],
+        [
+          "2",
+          "V"
+        ],
+        [
+          "3",
+          "U"
+        ],
+        [
+          "4",
+          "TAB1"
+        ],
+        [
+          "5",
+          "TAB2"
+        ]
+      ],
+      "schematicSaved": true,
+      "schematicNets": [
+        "MOTOR_W",
+        "MOTOR_V",
+        "MOTOR_U"
+      ],
+      "main": {
+        "n": 135,
+        "segments": 1208,
+        "vias": 200,
+        "pads": [
+          [
+            "1",
+            "MOTOR_W"
+          ],
+          [
+            "2",
+            "MOTOR_V"
+          ],
+          [
+            "3",
+            "MOTOR_U"
+          ],
+          [
+            "4",
+            ""
+          ],
+          [
+            "5",
+            ""
+          ]
+        ],
+        "drc": true,
+        "rat": {
+          "count": 0,
+          "returned": 0,
+          "more": false
+        },
+        "saved": true
+      },
+      "output": {
+        "n": 7,
+        "segments": 81,
+        "vias": 11,
+        "pads": [],
+        "drc": true,
+        "rat": {
+          "count": 0,
+          "returned": 0,
+          "more": false
+        },
+        "saved": null
+      }
+    },
+    {
+      "sequence": "以前一轮主板优先副本重开，从原理图开始",
+      "firstPins": [
+        [
+          "1",
+          "W"
+        ],
+        [
+          "2",
+          "V"
+        ],
+        [
+          "3",
+          "U"
+        ],
+        [
+          "4",
+          "TAB1"
+        ],
+        [
+          "5",
+          "TAB2"
+        ]
+      ],
+      "returnPins": [
+        [
+          "1",
+          "W"
+        ],
+        [
+          "2",
+          "V"
+        ],
+        [
+          "3",
+          "U"
+        ],
+        [
+          "4",
+          "TAB1"
+        ],
+        [
+          "5",
+          "TAB2"
+        ]
+      ],
+      "schematicSaved": null,
+      "schematicNets": [
+        "MOTOR_W",
+        "MOTOR_V",
+        "MOTOR_U"
+      ],
+      "main": {
+        "n": 135,
+        "segments": 1208,
+        "vias": 200,
+        "pads": [
+          [
+            "1",
+            "MOTOR_W"
+          ],
+          [
+            "2",
+            "MOTOR_V"
+          ],
+          [
+            "3",
+            "MOTOR_U"
+          ],
+          [
+            "4",
+            ""
+          ],
+          [
+            "5",
+            ""
+          ]
+        ],
+        "drc": true,
+        "rat": {
+          "count": 0,
+          "returned": 0,
+          "more": false
+        },
+        "saved": null
+      },
+      "output": {
+        "n": 7,
+        "segments": 81,
+        "vias": 11,
+        "pads": [],
+        "drc": true,
+        "rat": {
+          "count": 0,
+          "returned": 0,
+          "more": false
+        },
+        "saved": null
+      }
+    },
+    {
+      "sequence": "以前一轮原理图优先副本重开，从主板开始",
+      "firstPins": [
+        [
+          "1",
+          "W"
+        ],
+        [
+          "2",
+          "V"
+        ],
+        [
+          "3",
+          "U"
+        ],
+        [
+          "4",
+          "TAB1"
+        ],
+        [
+          "5",
+          "TAB2"
+        ]
+      ],
+      "returnPins": [
+        [
+          "1",
+          "W"
+        ],
+        [
+          "2",
+          "V"
+        ],
+        [
+          "3",
+          "U"
+        ],
+        [
+          "4",
+          "TAB1"
+        ],
+        [
+          "5",
+          "TAB2"
+        ]
+      ],
+      "schematicSaved": true,
+      "schematicNets": [
+        "MOTOR_W",
+        "MOTOR_V",
+        "MOTOR_U"
+      ],
+      "main": {
+        "n": 135,
+        "segments": 1208,
+        "vias": 200,
+        "pads": [
+          [
+            "1",
+            "MOTOR_W"
+          ],
+          [
+            "2",
+            "MOTOR_V"
+          ],
+          [
+            "3",
+            "MOTOR_U"
+          ],
+          [
+            "4",
+            ""
+          ],
+          [
+            "5",
+            ""
+          ]
+        ],
+        "drc": true,
+        "rat": {
+          "count": 0,
+          "returned": 0,
+          "more": false
+        },
+        "saved": true
+      },
+      "output": {
+        "n": 7,
+        "segments": 81,
+        "vias": 11,
+        "pads": [],
+        "drc": true,
+        "rat": {
+          "count": 0,
+          "returned": 0,
+          "more": false
+        },
+        "saved": null
+      }
+    }
+  ]
+}

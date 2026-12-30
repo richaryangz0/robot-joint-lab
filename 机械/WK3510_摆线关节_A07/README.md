@@ -1,6 +1,8 @@
 # A07 紧凑双摆线关节
 
-[**下载完整装配体**](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-SolidWorks.zip)　·　[**配套 PCB**](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-PCB.zip)　·　[查看转角验证表](输入输出与干涉检查.csv)
+> A07 存档，下载链接固定到当时的配套版本。[查看最新关节与 PCB](../../README.md)。
+
+[**下载完整装配体**](https://github.com/richaryangz0/robot-joint-lab/releases/download/wk3510-a07-r5/WK3510-SolidWorks.zip)　·　[**配套 PCB**](https://github.com/richaryangz0/robot-joint-lab/releases/download/wk3510-a07-r5/WK3510-PCB.zip)　·　[查看转角验证表](输入输出与干涉检查.csv)
 
 ![A07 输出法兰与通风后盖](../../docs/preview/A07-ends.png)
 
