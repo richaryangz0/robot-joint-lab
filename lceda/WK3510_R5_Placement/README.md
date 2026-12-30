@@ -1,21 +1,19 @@
-# WK3510 R5 驱动板与 A07 关节总装
+# WK3510 驱动板与关节装配
 
-[**下载嘉立创 EDA 工程**](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-PCB.zip)　·　[**下载 SOLIDWORKS 装配体与全部零件**](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-SolidWorks.zip)　·　[最新发布](https://github.com/richaryangz0/robot-joint-lab/releases/latest)
+[**下载嘉立创双板工程**](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-PCB.zip)　·　[**下载 SOLIDWORKS 总装与零件**](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-SolidWorks.zip)　·　[发布记录](https://github.com/richaryangz0/robot-joint-lab/releases)
 
-![关节模型与双面布线预览](../../docs/preview/WK3510-A07-R5.png)
+**当前版本为 R5C2 与 A09。** PCB 压缩包完整解压后，用嘉立创 EDA 专业版打开 \`lceda/WK3510_R5C2/WK3510_R5C2.eprj3\`。在工程树中双击 **WK3510_Main** 看四层主板，双击 **WK3510_Output** 看输出读头板。两块板均有封装、器件位置和实际走线。
 
-| 直接查看 | 设计内容 |
+[**直接看工程**](../WK3510_R5C2/)　·　[原理图](../WK3510_R5C2/sch/Drive/)　·　[输出读头](../WK3510_R5C2/sch/Output/)　·　[焊盘与开图验证](../R5C2_机电复核/J5与双板复核.md)
+
+[![六处布局复核](../R5C2_机电复核/布局六处复核.png)](../R5C2_机电复核/布局定位.md)
+
+| [主板顶层走线](../R5C2_机电复核/Main_1_铜线.png) | [主板底层走线](../R5C2_机电复核/Main_2_铜线.png) |
 | --- | --- |
-| [完整双板工程](../WK3510_R5_Routed/) · [驱动原理图](../WK3510_R5_Routed/sch/Drive/) · [输出编码器原理图](../WK3510_R5_Routed/sch/Output/) | 主板四层，输出读头板双层。主控为 STM32G474，电机轴和输出轴分别采用 AS5047P 和 MA732。 |
-| [原生总装与零件](../../机械/WK3510_摆线关节_A07/) · [转角与干涉检查](../../机械/WK3510_摆线关节_A07/输入输出与干涉检查.csv) | 单固定件，通过输入角度配合驱动两片摆线轮、输出法兰及磁环。 |
-| [布线与电路复核](../R5_紧凑版复核/布线与原理图复核.md) · [软件在环](../../simulink/WK3510/R5/) | 自编程序自动布线，原生 DRC 通过。524 个焊盘已对照原理图，实物验证待进行。 |
+| [![功率与保护](../R5C2_机电复核/Main_1_位号.png)](../R5C2_机电复核/Main_1_铜线.png) | [![控制与测角](../R5C2_机电复核/Main_2_位号.png)](../R5C2_机电复核/Main_2_铜线.png) |
 
-## 主板与读头板
+J5 以脚号为准，1/W、2/V、3/U。使用了本地程序自动布线。[双板引脚、逐段来源与复核记录](../R5C2_机电复核/)和[布局建议](../R5C2_机电复核/布局定位.md)保留待改项。当前是设计评审版，暂不投板或上电。
 
-| 主板顶层 | 主板底层 |
-| --- | --- |
-| [![功率与保护](../R5_紧凑版复核/Main_1_位号.png)](../R5_紧凑版复核/Main_1_铜线.png) | [![控制与测角](../R5_紧凑版复核/Main_2_位号.png)](../R5_紧凑版复核/Main_2_铜线.png) |
+[**A09 原生总装与双板位置**](../../机械/WK3510_紧凑关节_A09/)　·　[单独的 R5 软件在环](../../simulink/WK3510/R5/)　·　[历史布局](历史布局/)　·　[R5B 电路对照](../WK3510_R5B/)
 
-[查看主板内层 1](../R5_紧凑版复核/Main_15_铜线.png)　·　[输出读头板位号](../R5_紧凑版复核/Output_1_位号.png)　·　[读头板铜线](../R5_紧凑版复核/Output_1_铜线.png)
-
-当前为评审版。待复核保护时序、制动回灌、模拟采样及机械配合。目录保留早期 Placement 链接，[历史布局](历史布局/)仅供对比。
+本目录保留早期简历和分享地址。当前主板、输出板、原理图都在上方 R5C2 工程。

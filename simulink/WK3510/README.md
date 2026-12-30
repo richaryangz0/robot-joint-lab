@@ -2,9 +2,11 @@
 
 [关节与电路总览](../../README.md)　·　[下载 SOLIDWORKS 总装](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-SolidWorks.zip)　·　[下载嘉立创 PCB](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-PCB.zip)
 
+当前硬件为 [R5C2 双板](../../lceda/WK3510_R5C2/) 与 [A09 装配体](../../机械/WK3510_紧凑关节_A09/)。[采样间故障回归](../../firmware/WK3510_R5/评审_R5C2/)在主机上单独执行。以下模型保留原版参数，未验证 R5C2 实板。
+
 双击 [WK3510_Bench.slx](WK3510_Bench.slx) 即可运行。Windows MATLAB R2025b 与 Simulink，默认运行无需命令、无需先运行脚本，也不依赖 Motor Control Blockset、Simscape 或 Ubuntu。原 JointBench 示例保持不变。
 
-先看 [仿真结果与读图](WK3510_仿真结果与读图.pdf)。商家数据来自项目本地的 [WK3510 系列参数原图](../../电机资料/WK3510/03_参数与核对/WK3510系列_商家参数.jpg)。本目录只涉及仿真，未连接硬件或修改装配体。
+先看 [仿真结果与读图](WK3510_仿真结果与读图.pdf)。商家原图保存在本地，公开仓库列出了[本版模型参数与假设](src/wk_params.m)。v1 仍按 12∶1 计算，A09 实际设计为 9∶1，不能用 v1 曲线直接预测 A09 的负载能力。本目录只涉及仿真，未连接硬件或修改装配体。
 
 ## 第一次看曲线
 
