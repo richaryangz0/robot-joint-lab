@@ -112,7 +112,67 @@ def pcb(path):
                     components[k]["attrs"]["Unique ID"]) for k,no,net in pads)
 
 
+def check_library(root):
+    """The editor can load a symbol from either schematic or PCB first."""
+    definitions, devices = {}, {}
+    seen = Counter()
+    pages = sorted(root.glob("sch/*/*.esch2"))
+    boards = sorted(root.glob("pcb/*.epcb2"))
+    require((len(pages), len(boards)) == (9, 2), "expected nine sheets and two boards")
+    for path in pages + boards:
+        pins = defaultdict(dict)
+        attrs = defaultdict(dict)
+        loaded = defaultdict(set)
+        refinfo = defaultdict(dict)
+        parts = set()
+        local_devices = {}
+        padnets = {}
+        for section, uid, kind, key, item in records(path):
+            if section == "SYMBOL":
+                if kind == "PIN":
+                    loaded[uid].add(key)
+                if kind == "ATTR" and item["key"] in ("Pin Number", "Pin Name"):
+                    attrs[uid, item["parentId"]][item["key"]] = str(item["value"])
+            if section == "DEVICE" and kind == "META":
+                meta = item.get("attributes", {})
+                local_devices[uid] = meta.get("Symbol"), meta.get("Footprint")
+                require(devices.setdefault(uid, local_devices[uid]) == local_devices[uid],
+                        ("inconsistent device", path.name, uid))
+            if section in ("SCH_PAGE", "PCB"):
+                if kind == "COMPONENT":
+                    parts.add(key)
+                if kind == "ATTR":
+                    refinfo[item.get("parentId", "")][item["key"]] = item.get("value")
+                if kind == "PAD_NET":
+                    _, comp, num, _ = json.loads(key)
+                    padnets[comp, str(num)] = item["padNet"]
+        for uid, pin_keys in loaded.items():
+            for key in pin_keys:
+                pin = attrs[uid, key]
+                pins[uid][key] = pin.get("Pin Number", ""), pin.get("Pin Name", "")
+            values = sorted(pins[uid].values())
+            require(definitions.setdefault(uid, values) == values,
+                    ("pin names differ between files", uid, path.name))
+        for key in parts:
+            info = refinfo[key]
+            if info.get("Designator") != "J5":
+                continue
+            symbol, footprint = local_devices[info["Device"]]
+            require(symbol == info.get("Symbol", symbol) and footprint == info["Footprint"],
+                    ("J5 symbol/footprint mismatch", path.name))
+            table = dict(pins[symbol].values())
+            require(table == {"1": "W", "2": "V", "3": "U", "4": "TAB1", "5": "TAB2"},
+                    ("J5 pin labels", path.name, table))
+            if path.suffix == ".epcb2":
+                require([padnets[key, n] for n in "123"] == ["MOTOR_W", "MOTOR_V", "MOTOR_U"],
+                        ("J5 PCB pads", path.name))
+            seen[path.suffix] += 1
+    require(seen == Counter({".esch2": 1, ".epcb2": 1}), ("J5 missing", seen))
+    print("J5 W/V/U and embedded library OK.", len(definitions), "symbols,", len(devices), "devices")
+
+
 def audit():
+    check_library(BOARD)
     reports = data(REVIEW/"两板核查结果.json")
     flat = {}
     with (REVIEW/"两板引脚逐点核对.csv").open(encoding="utf-8-sig",newline="") as stream:
