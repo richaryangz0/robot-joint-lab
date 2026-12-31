@@ -1,0 +1,16 @@
+{
+  "pcb/WK3510_Main.epcb2": "5611022cbc8ffd74d397e099e3cff411005af5dcdadf41fba0a302ab0375fc66",
+  "pcb/WK3510_Output.epcb2": "0d8274d85f035b2d12d39457a97070f977d8c898d6a0295e4ada4f350a49d688",
+  "sch/Drive/01_MCU_CAN.esch2": "e352d1643305217cdf2cbaeab98972af4f9f71006e0dca8c0682701376be77b9",
+  "sch/Drive/02_Drive.esch2": "6b42209292b2e884854470485e87fca29ac4e15ffebbb3b377687edb45fccf4a",
+  "sch/Drive/03_Sense_SPI.esch2": "a9db924db58b34696ecf14155a0cb0aa64dc7edb29f5af85b5d760a157500cf0",
+  "sch/Drive/04_USB.esch2": "19bb755b32d5a11152afc8388d672d7ce7f2851ea5e17a1fdc2901fa264832dd",
+  "sch/Drive/05_Output_FPC.esch2": "0ce681e39eb1e76a9451eb4a074795f2ac1070436d03e32fa8c05142ddab100f",
+  "sch/Drive/06_Buttons_CAN.esch2": "d01d993f336d99400085477b2f5ab451ca14cdeace61b92c0d259f83cbadb845",
+  "sch/Drive/07_Power.esch2": "1806b19458eee0731b27e8290ff34832b7dbe74596f6ccba42f4338dbc933a5b",
+  "sch/Drive/08_Phase_Trip.esch2": "8ae30ffe0e1cebb51ef82d87b42955b4aae6460da12e68305d21cbba0d853e30",
+  "sch/Drive/Drive.ecfg": "8635876abd955091dd1bdf4853e39e153461ff7906e377893d718abeded39403",
+  "sch/Output/01_Output_Encoder.esch2": "66e57483b1fcd2050d006a845a8c08570961907666277839b7020c9b56024216",
+  "sch/Output/Output.ecfg": "599203756474d7ad19a1aec1801a91534eb0c6dc0f03d768a03fb6e462bbde56",
+  "WK3510_R5C3.eprj3": "e3b8ce69e22947eb6ba2d0e79a4af26d747fedbbeb3dbe3adcd443d26e17e6d4"
+}
