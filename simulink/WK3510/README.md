@@ -2,7 +2,7 @@
 
 [关节与电路总览](../../README.md)　·　[下载 SOLIDWORKS 总装](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-SolidWorks.zip)　·　[下载嘉立创 PCB](https://github.com/richaryangz0/robot-joint-lab/releases/latest/download/WK3510-PCB.zip)
 
-当前硬件为 [R5C2 双板](../../lceda/WK3510_R5C2/) 与 [A09 装配体](../../机械/WK3510_紧凑关节_A09/)。[采样间故障回归](../../firmware/WK3510_R5/评审_R5C2/)在主机上单独执行。以下模型保留原版参数，未验证 R5C2 实板。
+当前硬件为 [R5C3 双板](../../lceda/WK3510_R5C3/) 与 [A09 装配体](../../机械/WK3510_紧凑关节_A09/)。[采样间故障回归](../../firmware/WK3510_R5/评审_R5C2/)在主机上单独执行。R5C3 沿用 R5C2 原理图。以下模型保留原版参数，未验证 R5C3 实板。
 
 双击 [WK3510_Bench.slx](WK3510_Bench.slx) 即可运行。Windows MATLAB R2025b 与 Simulink，默认运行无需命令、无需先运行脚本，也不依赖 Motor Control Blockset、Simscape 或 Ubuntu。原 JointBench 示例保持不变。
 

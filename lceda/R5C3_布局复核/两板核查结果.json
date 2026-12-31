@@ -1,0 +1,112 @@
+{
+  "Main": {
+    "source": "WK3510_Main.epcb2",
+    "sha256": "5611022cbc8ffd74d397e099e3cff411005af5dcdadf41fba0a302ab0375fc66",
+    "components": 135,
+    "models": 135,
+    "pins": 493,
+    "track_stats": {
+      "继承 · 指定路径": {
+        "LINE": 470,
+        "VIA": 74
+      },
+      "继承 · 本地程序自动布线": {
+        "LINE": 725,
+        "VIA": 114
+      },
+      "继承自动布线 · 编辑器合并或拆分": {
+        "LINE": 3
+      },
+      "R5C3 · 指定路径": {
+        "LINE": 19,
+        "VIA": 5
+      }
+    },
+    "board_vias": 193,
+    "vias_by_drill_mm": {
+      "0.25": 168,
+      "0.3": 25
+    },
+    "pour_areas_approx_mm2": {
+      "1": 1200.2,
+      "2": 1463.311,
+      "16": 2199.261
+    },
+    "layout_scan": {
+      "total_lines": 1217,
+      "total_length_mm": 1704.58,
+      "non_45_segment_count": 0,
+      "bends_90_count": 19,
+      "bends_acute_foldback_count": 11,
+      "t_junction_node_count": 13,
+      "fragment_lt_0_5mm_count": 319,
+      "via_in_pad_count": 0,
+      "dangling_stub_count": 22,
+      "parallel_redundant_count": 6,
+      "long_diagonal_gt_3mm_count": 45
+    },
+    "route_score_cost": 365204.58,
+    "native_check": {
+      "passed": true,
+      "components": 135,
+      "lines": 1209,
+      "vias": 201,
+      "rat": {
+        "total": 0,
+        "returned": 0,
+        "more": false
+      },
+      "detail": null
+    }
+  },
+  "Output": {
+    "source": "WK3510_Output.epcb2",
+    "sha256": "0d8274d85f035b2d12d39457a97070f977d8c898d6a0295e4ada4f350a49d688",
+    "components": 7,
+    "models": 7,
+    "pins": 39,
+    "track_stats": {
+      "继承 · 本地程序自动布线": {
+        "LINE": 70,
+        "VIA": 10
+      },
+      "R5C3 · 指定路径": {
+        "LINE": 5,
+        "VIA": 1
+      }
+    },
+    "board_vias": 11,
+    "vias_by_drill_mm": {
+      "0.25": 11
+    },
+    "pour_areas_approx_mm2": {
+      "2": 202.719
+    },
+    "layout_scan": {
+      "total_lines": 75,
+      "total_length_mm": 85.99,
+      "non_45_segment_count": 0,
+      "bends_90_count": 0,
+      "bends_acute_foldback_count": 0,
+      "t_junction_node_count": 2,
+      "fragment_lt_0_5mm_count": 23,
+      "via_in_pad_count": 0,
+      "dangling_stub_count": 2,
+      "parallel_redundant_count": 0,
+      "long_diagonal_gt_3mm_count": 2
+    },
+    "route_score_cost": 21035.99,
+    "native_check": {
+      "passed": true,
+      "components": 7,
+      "lines": 75,
+      "vias": 11,
+      "rat": {
+        "total": 0,
+        "returned": 0,
+        "more": false
+      },
+      "detail": null
+    }
+  }
+}
